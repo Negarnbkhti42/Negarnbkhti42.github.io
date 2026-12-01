@@ -33,7 +33,7 @@ export default function Home() {
           <div className="flex flex-col gap-4 w-full">
             {experiences.map((experience) => (
               <Experience
-                key={`${experience.company}-${experience.date}`}
+                key={`${experience.company}-${experience.startDate}`}
                 {...experience}
               />
             ))}
