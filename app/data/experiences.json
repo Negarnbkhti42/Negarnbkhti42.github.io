@@ -1,22 +1,55 @@
 [
   {
-    "title": "Software Engineer",
-    "company": "Company A",
-    "date": "Jan 2020 - Present",
+    "title": "Student assistant",
+    "company": "Universität Siegen (Fab lab)",
+    "startDate": "Jul 2025",
+    "endDate": "",
     "description": [
-      "Developed and maintained web applications using React, Node.js, and MongoDB.",
-      "Collaborated with cross-functional teams to design and implement new features.",
-      "Optimized application performance and improved user experience."
+      "Full-stack web development using Django",
+      "Design and development of the LabManager system for Fab lab Siegen from a user-centric perspective"
     ]
   },
   {
-    "title": "Frontend Developer",
-    "company": "Company B",
-    "date": "Jun 2018 - Dec 2019",
+    "title": "Student assistant",
+    "company": "Universität Siegen (Fab lab)",
+    "startDate": "Feb 2025",
+    "endDate": "May 2026",
     "description": [
-      "Built responsive and interactive user interfaces using HTML, CSS, and JavaScript.",
-      "Worked closely with designers to implement UI/UX designs.",
-      "Participated in code reviews and contributed to team knowledge sharing."
+      "Managing and analyzing data from user studies",
+      "Design and development of smart home prototypes based on results of user studies"
+    ]
+  },
+  {
+    "title": "Mid-level front-end developer",
+    "company": "Tapsi ride-hailing service",
+    "startDate": "Jul 2023",
+    "endDate": "Sep 2024",
+    "description": [
+      "Contributed to refactoring and modularization of Tapsi's code base, ensuring high-quality, scalable, and maintainable code",
+      "Design and development of smart home prototypes based on results of user studies",
+      "Collaborated on the open-source project to develop the 'Tapsi design system', leveraging Web Components to create reusable, scalable, and accessible UI elements"
+    ]
+  },
+  {
+    "title": "Flutter Developer",
+    "company": "AYOT Smart House IOT platform (startup at Sharif innovation center)",
+    "startDate": "Jul 2021",
+    "endDate": "Sep 2023",
+    "description": [
+      "Independently acquired expertise in Flutter, actively engaging in hands-on development, contributing to the AYOT Smart House IoT platform.",
+      "Developed and maintained user-friendly applications on the AYOT Smart House IoT platform using Flutter framework",
+      "Optimized application performance and responsiveness while ensuring compatibility across various devices and screen sizes"
+    ]
+  },
+  {
+    "title": "Front-End Developer Intern",
+    "company": "Divar e-commerce",
+    "startDate": "Aug 2021",
+    "endDate": "Sep 2021",
+    "description": [
+      "Experienced planning and leading a project using the SCRUM methodology",
+      "Created an e-commerce website by implementing a design and using mobile-first approach",
+      "Participated in Non-technical process tasks such as pull review"
     ]
   }
 ]
