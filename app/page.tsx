@@ -18,10 +18,12 @@ export default function Home() {
           </div>
           <div className="flex flex-col gap-4 md:pl-8">
             <h1 className="text-4xl font-bold">Negar Nobakhti</h1>
-            <p className="text-lg">
-              I am a software engineer with a passion for building web
-              applications. I have experience in full-stack development and
-              enjoy working with modern web technologies.
+            <p className="text-lg text-justify">
+              HCI master’s student at Universität Siegen with a strong
+              foundation in software development and user-centered design.
+              Passionate about creating usable, impactful, and maintainable
+              digital systems through thoughtful problem-solving, collaboration,
+              and continuous learning.
             </p>
           </div>
         </div>
