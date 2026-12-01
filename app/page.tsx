@@ -7,13 +7,13 @@ export default function Home() {
     <div className="flex flex-col flex-1 items-center justify-center font-sans bg-background">
       <main className="flex flex-1 w-full max-w-6xl flex-col items-center justify-between py-32 px-16 bg-background sm:items-start">
         <div className="flex flex-col items-start justify-center w-full gap-4 md:flex-row md:items-start">
-          <div className="bg-[url('/Headshot.png')] bg-cover inset-shadow-profile">
+          <div className="flex items-center justify-center w-[20rem] md:w-[20rem] md:min-w-[20rem] bg-gbd-surface rounded-[10px] backdrop-blur-[10px] border-2 border-gbd-rim ">
             <Image
               src="/Headshot.png"
               alt="headshot"
-              width={700}
-              height={800}
-              className="invisible"
+              width={300}
+              height={400}
+              className="rounded-[10px] object-cover w-full"
             />
           </div>
           <div className="flex flex-col gap-4 md:pl-8">
@@ -30,7 +30,10 @@ export default function Home() {
           <h2 className="text-2xl font-bold">Work Experience</h2>
           <div className="flex flex-col gap-4 w-full">
             {experiences.map((experience) => (
-              <Experience key={`${experience.company}-${experience.date}`} {...experience} />
+              <Experience
+                key={`${experience.company}-${experience.date}`}
+                {...experience}
+              />
             ))}
           </div>
         </div>
