@@ -9,13 +9,13 @@ export default function Home() {
   return (
     <div>
       <div className="flex flex-col items-start justify-center w-full gap-4 md:flex-row md:items-start">
-        <div className="flex items-center justify-center w-[20rem] md:w-[20rem] md:min-w-[20rem] bg-gbd-surface rounded-[10px] backdrop-blur-[10px] border-2 border-gbd-rim ">
+        <div className="flex items-center justify-center w-[20rem] md:w-[20rem] md:min-w-[20rem]">
           <Image
             src="/Negar_Headshot_nobg.png"
             alt="headshot"
             width={300}
             height={400}
-            className="rounded-[10px] object-cover w-full"
+            className="object-cover w-full"
           />
         </div>
         <div className="flex flex-col gap-4 md:pl-8">
