@@ -8,7 +8,7 @@ import educations from "./data/education.json";
 export default function Home() {
   return (
     <div className="flex flex-col flex-1 items-center justify-center font-sans bg-background">
-      <main className="flex flex-1 w-full max-w-6xl flex-col items-center justify-between py-32 px-16 bg-background sm:items-start">
+      <main className="flex flex-1 w-full max-w-6xl flex-col items-center justify-between py-32 px-16 sm:items-start">
         <div className="flex flex-col items-start justify-center w-full gap-4 md:flex-row md:items-start">
           <div className="flex items-center justify-center w-[20rem] md:w-[20rem] md:min-w-[20rem] bg-gbd-surface rounded-[10px] backdrop-blur-[10px] border-2 border-gbd-rim ">
             <Image
