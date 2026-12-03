@@ -4,11 +4,12 @@ import Divider from "./components/Divider";
 
 import experiences from "./data/experiences.json";
 import educations from "./data/education.json";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center font-sans bg-background">
-      <main className="flex flex-1 w-full max-w-6xl flex-col items-center justify-between py-32 px-16 sm:items-start">
+    <div className="flex flex-col flex-1 items-center justify-center font-sans">
+      <main className="flex flex-1 w-full max-w-6xl flex-col items-center py-32 px-16 sm:items-start">
         <div className="flex flex-col items-start justify-center w-full gap-4 md:flex-row md:items-start">
           <div className="flex items-center justify-center w-[20rem] md:w-[20rem] md:min-w-[20rem] bg-gbd-surface rounded-[10px] backdrop-blur-[10px] border-2 border-gbd-rim ">
             <Image
@@ -31,17 +32,9 @@ export default function Home() {
           </div>
         </div>
         {/* work experiences */}
-        <div className="flex flex-col items-start justify-center w-full gap-4 mt-2">
-          <h2 className="text-2xl font-bold">Work Experience</h2>
-          <div className="flex flex-col gap-4 w-full">
-            {experiences.map((experience) => (
-              <Experience
-                key={`${experience.company}-${experience.startDate}`}
-                {...experience}
-              />
-            ))}
-          </div>
-        </div>
+        <Link href="/experiences" className="w-full">
+          Experiences
+        </Link>
         <Divider />
         {/* education */}
         <div className="flex flex-col items-start justify-center w-full gap-4 mt-2">
