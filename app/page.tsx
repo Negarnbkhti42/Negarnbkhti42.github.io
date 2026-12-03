@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Experience from "./components/Experience";
+import Experience from "./experiences/components/Experience";
 import Divider from "./components/Divider";
 
 import educations from "./data/education.json";

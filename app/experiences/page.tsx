@@ -1,4 +1,4 @@
-import Experience from "../components/Experience";
+import Experience from "./components/Experience";
 import experiences from "../data/experiences.json";
 
 export default function Experiences() {
