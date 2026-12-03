@@ -1,9 +1,9 @@
 import Image from "next/image";
-import Experience from "./experiences/components/Experience";
+import Experience from "./components/Experience";
 import Divider from "./components/Divider";
 
 import educations from "./data/education.json";
-import Link from "next/link";
+import experiences from "./data/experiences.json";
 
 export default function Home() {
   return (
@@ -29,13 +29,20 @@ export default function Home() {
         </div>
       </div>
       {/* work experiences */}
-      <Link href="/experiences" className="w-full">
-        Experiences
-      </Link>
-      <Divider />
+      <div className="flex flex-col items-start justify-center w-full gap-4 mt-8">
+        <h2 className="text-3xl font-bold self-center">Work Experience</h2>
+        <div className="flex flex-col gap-4 w-full">
+          {experiences.map((experience) => (
+            <Experience
+              key={`${experience.company}-${experience.startDate}`}
+              {...experience}
+            />
+          ))}
+        </div>
+      </div>
       {/* education */}
-      <div className="flex flex-col items-start justify-center w-full gap-4 mt-2">
-        <h2 className="text-2xl font-bold">Education</h2>
+      <div className="flex flex-col items-start justify-center w-full gap-4 mt-8">
+        <h2 className="text-3xl font-bold self-center">Education</h2>
         <div className="flex flex-col gap-4 w-full">
           {educations.map((edu) => (
             <Experience key={`${edu.company}-${edu.startDate}`} {...edu} />
