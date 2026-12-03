@@ -3,7 +3,7 @@ interface ExperienceProps {
   company: string;
   startDate: string;
   endDate: string;
-  description: string[];
+  description?: string[];
 }
 
 export default function Experience(props: Readonly<ExperienceProps>) {
@@ -14,7 +14,7 @@ export default function Experience(props: Readonly<ExperienceProps>) {
         {props.company} | {props.startDate} - {props.endDate || "Present"}
       </p>
       <ul className="list-disc list-inside text-sm">
-        {props.description.map((item, index) => (
+        {props.description?.map((item, index) => (
           <li key={index}>{item}</li>
         ))}
       </ul>
