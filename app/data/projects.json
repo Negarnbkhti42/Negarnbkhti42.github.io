@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Book Commerce & Library App",
+    "period": "Oct 2021 - Mar 2022",
+    "skills": ["Kotlin", "Mobile programming"],
+    "summary": "An Android application for browsing and managing book commerce and library activities.",
+    "details": [
+      "Designed and built an Android mobile application using Kotlin.",
+      "Applied mobile programming principles and Android development patterns in a complete hands-on project."
+    ]
+  },
+  {
+    "title": "Personal Info Masking",
+    "period": "Feb 2022 - Apr 2023",
+    "skills": ["Python", "Numpy", "Pandas", "NLTK", "NLP"],
+    "summary": "NLP tooling that identifies and masks sensitive personal information in Persian text.",
+    "details": [
+      "Built a program that extracts names, addresses, and phone numbers from text and masks personal information.",
+      "Refined and optimized Persian named-entity recognition libraries to improve recognition results."
+    ]
+  },
+  {
+    "title": "Health Information Search Engine",
+    "period": "Apr 2022 - Jun 2022",
+    "skills": ["Python", "Scikit-learn", "NLTK", "Elasticsearch"],
+    "summary": "A medical information search engine combining classification, clustering, and a web interface.",
+    "details": [
+      "Created a query search engine over a medical database using classification and clustering methods.",
+      "Compared boolean, TF-IDF, pre-trained transformer, and embedding-based retrieval methods.",
+      "Built a web-based interface for searching and exploring results."
+    ]
+  },
+  {
+    "title": "Sharif University Education System",
+    "period": "Mar 2023 - Sep 2023",
+    "skills": ["JavaScript", "PHP", "UX research", "UX design"],
+    "summary": "A research-led redesign of the student-facing education system at Sharif University.",
+    "details": [
+      "Conducted research to optimize the educational system and improve the student experience.",
+      "Analyzed student feedback, interviews, and surveys to identify stakeholder pain points.",
+      "Presented the redesigned interface and research findings to faculty with a clear impact rationale."
+    ]
+  }
+]
