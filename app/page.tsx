@@ -156,7 +156,7 @@ export default function Home() {
             <FaGithub /> Negarnbkhti42
           </a>
           <a
-            href="https://www.linkedin.com/in/negar-nobakhti-586548177"
+            href="https://www.linkedin.com/in/negar-nobakhti"
             target="_blank"
             rel="noreferrer"
           >

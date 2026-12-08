@@ -21,7 +21,7 @@
   },
   {
     "title": "Health Information Search Engine",
-    "period": "Apr 2022 - Jun 2022",
+    "period": "Apr 2023 - Jun 2023",
     "skills": ["Python", "Scikit-learn", "NLTK", "Elasticsearch"],
     "summary": "A medical information search engine combining classification, clustering, and a web interface.",
     "details": [
