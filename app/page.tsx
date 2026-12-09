@@ -2,68 +2,17 @@ import Image from "next/image";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
 import {
-  SiAngular,
-  SiCss,
-  SiDjango,
-  SiDart,
-  SiFlutter,
-  SiGithub,
-  SiHtml5,
-  SiJavascript,
-  SiKotlin,
-  SiPython,
-  SiReact,
-  SiRedux,
-  SiTypescript,
-  SiGit,
-  SiJest,
-  SiCplusplus,
-  SiMysql,
-  SiTailwindcss,
-} from "react-icons/si";
-import {
-  FaPuzzlePiece,
-  FaUsers,
-  FaRobot,
   FaEnvelope,
   FaLinkedin,
   FaGithub,
   FaLocationDot,
-  FaJava,
 } from "react-icons/fa6";
 
 import educations from "./data/education.json";
 import experiences from "./data/experiences.json";
+import { skills, engineeringSkills } from "./data/skills";
 
 export default function Home() {
-  const skills = [
-    { name: "HTML", icon: <SiHtml5 /> },
-    { name: "CSS", icon: <SiCss /> },
-    { name: "JavaScript", icon: <SiJavascript /> },
-    { name: "TypeScript", icon: <SiTypescript /> },
-    { name: "Dart", icon: <SiDart /> },
-    { name: "Java", icon: <FaJava /> },
-    { name: "Kotlin", icon: <SiKotlin /> },
-    { name: "C/C++", icon: <SiCplusplus /> },
-    { name: "Python", icon: <SiPython /> },
-    { name: "SQL", icon: <SiMysql /> },
-    { name: "React", icon: <SiReact /> },
-    { name: "Angular", icon: <SiAngular /> },
-    { name: "Redux", icon: <SiRedux /> },
-    { name: "Tailwind CSS", icon: <SiTailwindcss /> },
-    { name: "Web Components", icon: <FaPuzzlePiece /> },
-    { name: "Django", icon: <SiDjango /> },
-    { name: "Flutter", icon: <SiFlutter /> },
-  ];
-
-  const engineeringSkills = [
-    { name: "Git", icon: <SiGit /> },
-    { name: "GitHub", icon: <SiGithub /> },
-    { name: "Scrum", icon: <FaUsers /> },
-    { name: "Unit testing", icon: <SiJest /> },
-    { name: "AI-assisted work", icon: <FaRobot /> },
-  ];
-
   return (
     <div className="w-full overflow-hidden">
       <nav
