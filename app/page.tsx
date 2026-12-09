@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Experience from "./components/Experience";
 import Projects from "./components/Projects";
 import {
   FaEnvelope,
@@ -9,12 +8,12 @@ import {
 } from "react-icons/fa6";
 
 import educations from "./data/education.json";
-import experiences from "./data/experiences.json";
 import { skills, engineeringSkills } from "./data/skills";
+import Link from "next/dist/client/link";
 
 export default function Home() {
   return (
-    <div className="w-full overflow-hidden">
+    <>
       <nav
         className="mx-auto flex h-[76px] w-[min(1120px,calc(100%-48px))] items-center justify-between border-b border-line max-[700px]:w-[calc(100%-32px)]"
         aria-label="Primary navigation"
@@ -26,7 +25,7 @@ export default function Home() {
           NN
         </a>
         <div className="flex gap-8 text-sm text-[#4b5565] [&_a:hover]:text-accent max-[700px]:hidden">
-          <a href="#experience">Experience</a>
+          <Link href="/experiences">Experience</Link>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
         </div>
@@ -54,12 +53,12 @@ export default function Home() {
             </strong>
           </h1>
           <p className="mt-6 mb-3 text-[17px] leading-[1.5] font-bold">
-            Human-Computer Interaction · Software Engineering
+            Web developer · HCI specialist
           </p>
           <p className="m-0 max-w-[560px] text-base leading-[1.75] text-muted">
-            I create usable, impactful, and maintainable digital systems through
-            thoughtful problem identification, user-centered design, and close
-            collaboration.
+            I am passionate about creating usable, impactful, and maintainable
+            digital systems through thoughtful problem identification,
+            user-centered design, and close team collaboration.
           </p>
           <div className="mt-[30px] flex items-center gap-6">
             <a
@@ -113,28 +112,6 @@ export default function Home() {
           </a>
         </div>
       </header>
-
-      <section
-        className="mx-auto w-[min(1120px,calc(100%-48px))] scroll-mt-5 border-t border-line py-[100px] max-[700px]:w-[calc(100%-32px)] max-[700px]:py-[72px]"
-        id="experience"
-      >
-        <div className="mb-12 grid grid-cols-[180px_1fr] items-end max-[700px]:mb-8 max-[700px]:grid-cols-1 max-[700px]:gap-[10px]">
-          <p className="mb-2 text-xs font-extrabold uppercase tracking-[.12em] text-accent">
-            01 / Career
-          </p>
-          <h2 className="m-0 text-[clamp(42px,5vw,64px)] tracking-[-.05em]">
-            Experience
-          </h2>
-        </div>
-        <div className="relative">
-          {experiences.map((experience) => (
-            <Experience
-              key={`${experience.company}-${experience.startDate}-${experience.title}`}
-              {...experience}
-            />
-          ))}
-        </div>
-      </section>
 
       <section
         className="mx-auto w-[min(1120px,calc(100%-48px))] scroll-mt-5 border-t border-line py-[100px] max-[700px]:w-[calc(100%-32px)] max-[700px]:py-[72px]"
@@ -240,26 +217,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-
-      <footer className="flex min-h-[260px] w-full items-center justify-between bg-[#171826] px-[max(48px,calc((100%-1120px)/2))] py-[60px] text-white max-[700px]:min-h-[300px] max-[700px]:flex-col max-[700px]:items-start max-[700px]:justify-center max-[700px]:gap-7 max-[700px]:px-8 max-[700px]:py-12">
-        <div>
-          <p className="mb-[10px] text-[#b6b6c7]">
-            Have a project or opportunity?
-          </p>
-          <h2 className="m-0 text-[clamp(32px,4vw,52px)] tracking-[-.04em]">
-            Let&apos;s create something meaningful.
-          </h2>
-        </div>
-        <a
-          className="inline-flex items-center justify-center gap-5 rounded-full bg-white py-[15px] pr-5 pl-6 text-sm font-bold text-[#171826] transition-[translate,background-color] duration-200 hover:-translate-y-0.5 hover:bg-accent-dark hover:text-white"
-          href="mailto:negar.nobakhti01@gmail.com"
-        >
-          Get in touch{" "}
-          <span className="grid size-[26px] place-items-center rounded-full bg-accent text-white">
-            ↗
-          </span>
-        </a>
-      </footer>
-    </div>
+    </>
   );
 }
