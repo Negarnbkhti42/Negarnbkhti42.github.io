@@ -9,34 +9,10 @@ import {
 
 import educations from "./data/education.json";
 import { skills, engineeringSkills } from "./data/skills";
-import Link from "next/dist/client/link";
 
 export default function Home() {
   return (
     <>
-      <nav
-        className="mx-auto flex h-[76px] w-[min(1120px,calc(100%-48px))] items-center justify-between border-b border-line max-[700px]:w-[calc(100%-32px)]"
-        aria-label="Primary navigation"
-      >
-        <a
-          className="grid size-[38px] place-items-center rounded-full border-2 border-foreground text-[13px] font-extrabold"
-          href="#top"
-        >
-          NN
-        </a>
-        <div className="flex gap-8 text-sm text-[#4b5565] [&_a:hover]:text-accent max-[700px]:hidden">
-          <Link href="/experiences">Experience</Link>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-        </div>
-        <a
-          className="rounded-full border border-foreground px-[18px] py-[10px] text-[13px] font-bold transition-colors hover:bg-foreground hover:text-white max-[700px]:px-3 max-[700px]:py-2"
-          href="mailto:negar.nobakhti01@gmail.com"
-        >
-          Let&apos;s talk
-        </a>
-      </nav>
-
       <header
         className="relative mx-auto grid min-h-[620px] w-[min(1120px,calc(100%-48px))] grid-cols-[1fr_390px] items-center gap-[68px] py-14 pb-[92px] max-[900px]:grid-cols-[1fr_300px] max-[900px]:gap-[30px] max-[700px]:min-h-0 max-[700px]:w-[calc(100%-32px)] max-[700px]:grid-cols-1 max-[700px]:gap-0 max-[700px]:pt-[52px] max-[700px]:pb-[110px]"
         id="top"
