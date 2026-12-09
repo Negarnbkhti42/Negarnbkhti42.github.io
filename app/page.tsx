@@ -32,6 +32,8 @@ import {
   FaJava,
 } from "react-icons/fa6";
 
+import { FaLongArrowAltDown } from "react-icons/fa";
+
 import educations from "./data/education.json";
 import experiences from "./data/experiences.json";
 
@@ -119,7 +121,7 @@ export default function Home() {
             >
               Explore my work{" "}
               <span className="grid size-[26px] place-items-center rounded-full bg-white text-foreground">
-                ↓
+                <FaLongArrowAltDown size={14} />
               </span>
             </a>
             <a
@@ -130,7 +132,7 @@ export default function Home() {
             </a>
           </div>
         </div>
-        <div className="relative flex justify-center before:absolute before:bottom-[30px] before:left-[-24px] before:z-[3] before:size-[130px] before:rounded-full before:bg-[#dcd4ff] before:mix-blend-multiply before:content-[''] max-[700px]:order-first max-[700px]:mx-auto max-[700px]:mb-[10px] max-[700px]:before:left-[-20px] max-[700px]:before:size-[100px]">
+        <div className="relative flex justify-center before:absolute before:bottom-[30px] before:left-[-24px] before:z-[3] before:size-[130px] before:rounded-full before:bg-secondary-light before:mix-blend-multiply before:content-[''] max-[700px]:order-first max-[700px]:mx-auto max-[700px]:mb-[10px] max-[700px]:before:left-[-20px] max-[700px]:before:size-[100px]">
           <Image
             src="/Negar_Headshot_nobg.png"
             alt="Portrait of Negar Nobakhti"
@@ -139,7 +141,7 @@ export default function Home() {
             className="relative z-[2] h-[430px] w-[330px] rounded-[48%_48%_18px_18px] object-cover object-[center_18%] [filter:saturate(.88)] shadow-[0_30px_70px_rgba(64,68,99,.14)] max-[900px]:h-[380px] max-[900px]:w-[280px] max-[700px]:h-[300px] max-[700px]:w-[230px]"
             priority
           />
-          <div className="absolute top-[38px] right-[-18px] z-[1] size-[350px] rounded-full border border-[#bbb4dd] max-[900px]:size-[300px] max-[700px]:top-[38px] max-[700px]:right-[-30px] max-[700px]:size-[250px]" />
+          <div className="absolute top-[38px] right-[-18px] z-[1] size-[350px] rounded-full border border-line max-[900px]:size-[300px] max-[700px]:top-[38px] max-[700px]:right-[-30px] max-[700px]:size-[250px]" />
         </div>
         <div className="absolute bottom-9 left-0 flex gap-6 text-xs text-muted max-[700px]:bottom-6 max-[700px]:grid max-[700px]:w-full max-[700px]:grid-cols-2 max-[700px]:gap-x-[14px] max-[700px]:gap-y-[10px] [&_span]:flex [&_span]:items-center [&_span]:gap-[7px] [&_a]:flex [&_a]:items-center [&_a]:gap-[7px] [&_a:hover]:text-accent [&_a:nth-child(2)]:max-[700px]:col-span-full">
           <span>
@@ -205,12 +207,12 @@ export default function Home() {
             <div className="grid grid-cols-8 gap-x-2 gap-y-3 max-[700px]:grid-cols-4">
               {skills.map((skill) => (
                 <div
-                  className="flex min-h-[82px] flex-col items-center justify-center gap-2 rounded-xl transition-[translate,background-color] duration-200 hover:-translate-y-[3px] hover:bg-[#f4f1ff]"
+                  className="flex min-h-[82px] flex-col items-center justify-center gap-2 rounded-xl transition-[translate,background-color] duration-200 hover:-translate-y-[3px] hover:bg-accent-light"
                   key={skill.name}
                   title={skill.name}
                 >
                   <span
-                    className="text-[34px] text-[#30384a]"
+                    className="text-[34px] text-accent-dark"
                     aria-hidden="true"
                   >
                     {skill.icon}
@@ -230,7 +232,7 @@ export default function Home() {
                   className="flex min-h-12 items-center gap-3 border-b border-[#edf0f5] last:border-b-0 max-[900px]:odd:border-r max-[900px]:odd:pr-3 max-[700px]:odd:border-r-0 max-[700px]:odd:pr-0"
                   key={skill.name}
                 >
-                  <span className="grid size-[34px] shrink-0 place-items-center rounded-lg bg-[#f1effd] text-accent">
+                  <span className="grid size-[34px] shrink-0 place-items-center rounded-lg bg-accent-light text-accent">
                     {skill.icon}
                   </span>
                   <p className="m-0 text-[13px] font-bold">{skill.name}</p>

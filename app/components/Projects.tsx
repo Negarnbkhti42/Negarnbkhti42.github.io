@@ -45,14 +45,14 @@ export default function Projects() {
       <div className="grid grid-cols-2 gap-[18px] max-[700px]:grid-cols-1">
         {projects.map((project) => (
           <button
-            className="grid min-h-[230px] cursor-pointer grid-cols-[62px_1fr_28px] gap-[18px] rounded-[18px] border border-line bg-white p-[26px] text-left text-foreground transition-[translate,box-shadow,border-color] duration-[220ms] hover:-translate-y-[5px] hover:border-[#bcb1ee] hover:shadow-[0_20px_45px_rgba(85,76,130,.10)] max-[700px]:grid-cols-[52px_1fr] max-[700px]:p-5"
+            className="grid min-h-[230px] cursor-pointer grid-cols-[62px_1fr_28px] gap-[18px] rounded-[18px] border border-line bg-white p-[26px] text-left text-foreground transition-[translate,box-shadow,border-color] duration-[220ms] hover:-translate-y-[5px] hover:border-secondaryhover:shadow-[0_20px_45px_rgba(85,76,130,.10)] max-[700px]:grid-cols-[52px_1fr] max-[700px]:p-5"
             key={project.title}
             type="button"
             onClick={() => setActive(project)}
             aria-label={`View details for ${project.title}`}
           >
             <div
-              className="grid size-[58px] place-items-center rounded-[14px] bg-[#f0edff] text-[28px] text-accent max-[700px]:size-12"
+              className="grid size-[58px] place-items-center rounded-[14px] bg-accent-light text-[28px] text-accent max-[700px]:size-12"
               aria-hidden="true"
             >
               {projectIcon(project)}
@@ -68,7 +68,7 @@ export default function Projects() {
               <div className="mt-4 flex flex-wrap gap-[7px]">
                 {project.skills.map((skill) => (
                   <span
-                    className="rounded-full border border-[#e3e5ed] px-[9px] py-[5px] text-[10px] text-[#626a7b]"
+                    className="rounded-full border border-[#e3e5ed] px-[9px] py-[5px] text-[10px] text-muted"
                     key={skill}
                   >
                     {skill}
@@ -77,7 +77,7 @@ export default function Projects() {
               </div>
             </div>
             <span
-              className="grid size-7 place-items-center rounded-full border border-line text-accent max-[700px]:hidden"
+              className="grid size-7 place-items-center rounded-full border border-line text-secondary max-[700px]:hidden"
               aria-hidden="true"
             >
               ↗
@@ -101,7 +101,7 @@ export default function Projects() {
             aria-labelledby="project-modal-title"
           >
             <button
-              className="absolute top-[14px] right-[18px] grid size-9 place-items-center rounded-full border-0 bg-[#f1f2f6] text-[25px] leading-none text-[#555d6d]"
+              className="absolute top-[14px] right-[18px] grid size-9 place-items-center rounded-full border-0 bg-[#f1f2f6] text-[25px] leading-none"
               type="button"
               onClick={() => setActive(null)}
               aria-label="Close project details"
@@ -110,7 +110,7 @@ export default function Projects() {
             </button>
             <div className="flex items-center gap-4 pr-[34px]">
               <div
-                className="grid size-[58px] shrink-0 place-items-center rounded-[14px] bg-[#f0edff] text-[28px] text-accent"
+                className="grid size-[58px] shrink-0 place-items-center rounded-[14px] bg-accent-light text-[28px] text-accent"
                 aria-hidden="true"
               >
                 {projectIcon(active)}
@@ -133,7 +133,7 @@ export default function Projects() {
             <div className="mt-4 flex flex-wrap gap-[7px]">
               {active.skills.map((skill) => (
                 <span
-                  className="rounded-full border border-[#e3e5ed] px-[9px] py-[5px] text-[10px] text-[#626a7b]"
+                  className="rounded-full border border-[#e3e5ed] px-[9px] py-[5px] text-[10px] text-muted"
                   key={skill}
                 >
                   {skill}
