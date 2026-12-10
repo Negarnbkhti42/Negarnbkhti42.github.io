@@ -7,14 +7,21 @@
   --text-hero: clamp(3.625rem, 7vw, 5.75rem);
   --text-section: clamp(2.625rem, 5vw, 4rem);
   --color-background: #f6f7fb;
+  --color-surface: #ffffff;
   --color-foreground: #111827;
   --color-muted: #697386;
-  --color-accent: #7c63e7;
-  --color-accent-dark: #6350c9;
+  --color-accent: #6350c9;
+  --color-accent-dark: #5140ad;
+  --color-accent-soft: #f1effd;
   --color-line: #dde1ea;
+  --color-status: #347f50;
+  --color-overlay: rgb(17 24 39 / 48%);
+  --color-footer-background: #171826;
+  --color-footer-muted: #b6b6c7;
   --font-body: "Manrope", Arial, Helvetica, sans-serif;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
 }
 
 :root {

@@ -45,14 +45,14 @@ export default function Projects() {
       <div className="grid grid-cols-1 gap-4.5 tablet:grid-cols-2">
         {projects.map((project) => (
           <button
-            className="grid min-h-57.5 cursor-pointer project-card-columns gap-4.5 rounded-2xl border border-line bg-white p-5 text-left text-foreground transition-[translate,box-shadow,border-color] duration-200 hover:-translate-y-1 hover:border-[#bcb1ee] hover:shadow-lg tablet:p-6.5"
+            className="grid min-h-57.5 cursor-pointer project-card-columns gap-4.5 rounded-2xl border border-line bg-surface p-5 text-left text-foreground transition-[translate,box-shadow,border-color] duration-200 hover:-translate-y-1 hover:border-accent-soft hover:shadow-lg tablet:p-6.5"
             key={project.title}
             type="button"
             onClick={() => setActive(project)}
             aria-label={`View details for ${project.title}`}
           >
             <div
-              className="grid size-12 place-items-center rounded-xl bg-[#f0edff] text-2xl text-accent tablet:size-14.5"
+              className="grid size-12 place-items-center rounded-xl bg-accent-soft text-2xl text-accent tablet:size-14.5"
               aria-hidden="true"
             >
               {projectIcon(project)}
@@ -68,7 +68,7 @@ export default function Projects() {
               <div className="mt-4 flex flex-wrap gap-2">
                 {project.skills.map((skill) => (
                   <span
-                    className="rounded-full border border-[#e3e5ed] px-2.5 py-1.5 text-xs text-[#626a7b]"
+                    className="rounded-full border border-line px-2.5 py-1.5 text-xs text-muted"
                     key={skill}
                   >
                     {skill}
@@ -88,20 +88,20 @@ export default function Projects() {
 
       {active && (
         <div
-          className="fixed inset-0 z-50 grid place-items-center bg-[rgba(17,24,39,.48)] p-6 backdrop-blur-sm"
+          className="fixed inset-0 z-50 grid place-items-center bg-overlay p-6 backdrop-blur-sm"
           role="presentation"
           onMouseDown={(event) => {
             if (event.target === event.currentTarget) setActive(null);
           }}
         >
           <section
-            className="relative modal-frame overflow-y-auto rounded-2xl bg-white px-5 py-6 shadow-2xl tablet:p-8"
+            className="relative modal-frame overflow-y-auto rounded-2xl bg-surface px-5 py-6 shadow-2xl tablet:p-8"
             role="dialog"
             aria-modal="true"
             aria-labelledby="project-modal-title"
           >
             <button
-              className="absolute top-3.5 right-4.5 grid size-9 place-items-center rounded-full border-0 bg-[#f1f2f6] text-2xl leading-none text-[#555d6d]"
+              className="absolute top-3.5 right-4.5 grid size-9 place-items-center rounded-full border-0 bg-accent-soft text-2xl leading-none text-muted"
               type="button"
               onClick={() => setActive(null)}
               aria-label="Close project details"
@@ -110,7 +110,7 @@ export default function Projects() {
             </button>
             <div className="flex items-center gap-4 pr-8.5">
               <div
-                className="grid size-14.5 shrink-0 place-items-center rounded-xl bg-[#f0edff] text-2xl text-accent"
+                className="grid size-14.5 shrink-0 place-items-center rounded-xl bg-accent-soft text-2xl text-accent"
                 aria-hidden="true"
               >
                 {projectIcon(active)}
@@ -133,14 +133,14 @@ export default function Projects() {
             <div className="mt-4 flex flex-wrap gap-2">
               {active.skills.map((skill) => (
                 <span
-                  className="rounded-full border border-[#e3e5ed] px-2.5 py-1.5 text-xs text-[#626a7b]"
+                  className="rounded-full border border-line px-2.5 py-1.5 text-xs text-muted"
                   key={skill}
                 >
                   {skill}
                 </span>
               ))}
             </div>
-            <ul className="mt-6 mb-0 pl-5 leading-relaxed list-disc text-[#4d5566] [&_li+li]:mt-2">
+            <ul className="mt-6 mb-0 pl-5 leading-relaxed list-disc text-muted [&_li+li]:mt-2">
               {active.details.map((detail) => (
                 <li key={detail}>{detail}</li>
               ))}
