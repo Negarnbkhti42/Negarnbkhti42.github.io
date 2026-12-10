@@ -37,7 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               NN
             </Link>
             <div className="hidden gap-8 text-sm text-muted [&_a:hover]:text-accent tablet:flex">
-              <Link href="/experiences">Experience</Link>
+              <Link href="/resume">Resume</Link>
               <Link href="/#skills">Skills</Link>
               <Link href="/#projects">Projects</Link>
             </div>
