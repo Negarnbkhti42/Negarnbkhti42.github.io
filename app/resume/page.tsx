@@ -1,4 +1,6 @@
 import Experience from "./components/Experience";
+import Volunteership from "./components/Volunteership";
+import Achievements from "./components/Achievements";
 import experiences from "../data/experiences.json";
 
 export default function ResumePage() {
@@ -10,7 +12,7 @@ export default function ResumePage() {
           My professional experiences and achievements
         </p>
       </header>
-      <section>
+      <section className="mb-18 tablet:mb-25">
         <div className="mb-8 grid section-heading-columns items-end gap-2.5 tablet:mb-12 tablet:gap-0">
           <p className="mb-2 text-xs font-extrabold uppercase tracking-widest text-accent">
             01 / Career
@@ -26,6 +28,10 @@ export default function ResumePage() {
           ))}
         </div>
       </section>
+      <div className="grid gap-18 tablet:gap-25">
+        <Volunteership />
+        <Achievements />
+      </div>
     </main>
   );
 }
