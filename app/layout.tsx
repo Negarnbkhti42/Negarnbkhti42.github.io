@@ -32,12 +32,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           >
             <Link
               className="grid size-9.5 place-items-center rounded-full border-2 border-foreground text-sm font-extrabold"
-              href="/#top"
+              href="/"
             >
               NN
             </Link>
             <div className="hidden gap-8 text-sm text-muted [&_a:hover]:text-accent tablet:flex">
-              <Link href="/resume">Resume</Link>
+              <Link href="/resume">Resum&eacute;</Link>
               <Link href="/#skills">Skills</Link>
               <Link href="/#projects">Projects</Link>
             </div>
