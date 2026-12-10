@@ -1,6 +1,11 @@
 @import "tailwindcss";
 
 @theme inline {
+  --breakpoint-mobile: 43.75rem;
+  --breakpoint-tablet: 56.25rem;
+  --text-footer: clamp(2rem, 4vw, 3.25rem);
+  --text-hero: clamp(3.625rem, 7vw, 5.75rem);
+  --text-section: clamp(2.625rem, 5vw, 4rem);
   --color-background: #f6f7fb;
   --color-foreground: #111827;
   --color-muted: #697386;
@@ -10,4 +15,113 @@
   --font-body: "Manrope", Arial, Helvetica, sans-serif;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  --layout-gutter: 1.5rem;
+}
+
+@media (max-width: 43.75rem) {
+  :root {
+    --layout-gutter: 1rem;
+  }
+}
+
+@utility page-container {
+  width: min(70rem,
+      calc(100% - var(--layout-gutter) - var(--layout-gutter)));
+  margin-inline: auto;
+}
+
+@utility footer-gutter {
+  padding-inline: max(calc(var(--layout-gutter) + var(--layout-gutter)),
+      calc((100% - 70rem) / 2));
+}
+
+@utility modal-frame {
+  width: 100%;
+  max-width: 38.75rem;
+  max-height: 90vh;
+}
+
+@utility hero-columns {
+  grid-template-columns: minmax(0, 1fr) 24.375rem;
+
+  @media (max-width: 56.25rem) {
+    grid-template-columns: minmax(0, 1fr) 18.75rem;
+  }
+
+  @media (max-width: 43.75rem) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@utility project-card-columns {
+  grid-template-columns: 3.875rem minmax(0, 1fr) 1.75rem;
+
+  @media (max-width: 43.75rem) {
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+  }
+}
+
+@utility section-heading-columns {
+  grid-template-columns: 11.25rem minmax(0, 1fr);
+
+  @media (max-width: 43.75rem) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@utility skills-columns {
+  grid-template-columns: minmax(0, 1fr) 17.5rem;
+
+  @media (max-width: 56.25rem) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@utility timeline-columns {
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+
+  @media (max-width: 43.75rem) {
+    grid-template-columns: 1.125rem minmax(0, 1fr);
+  }
+}
+
+@utility profile-frame {
+  width: 20.625rem;
+  height: 26.875rem;
+
+  @media (max-width: 56.25rem) {
+    width: 17.5rem;
+    height: 23.75rem;
+  }
+
+  @media (max-width: 43.75rem) {
+    width: 14.375rem;
+    height: 18.75rem;
+  }
+}
+
+@utility portrait-ring {
+  width: 21.875rem;
+  height: 21.875rem;
+
+  @media (max-width: 56.25rem) {
+    width: 18.75rem;
+    height: 18.75rem;
+  }
+
+  @media (max-width: 43.75rem) {
+    width: 15.625rem;
+    height: 15.625rem;
+  }
+}
+
+@utility portrait-shape {
+  border-radius: 48% 48% 1.125rem 1.125rem;
+}
+
+@utility object-portrait {
+  object-position: center 18%;
 }

@@ -42,33 +42,33 @@ export default function Projects() {
 
   return (
     <>
-      <div className="grid grid-cols-2 gap-[18px] max-[700px]:grid-cols-1">
+      <div className="grid grid-cols-2 gap-4.5 max-mobile:grid-cols-1">
         {projects.map((project) => (
           <button
-            className="grid min-h-[230px] cursor-pointer grid-cols-[62px_1fr_28px] gap-[18px] rounded-[18px] border border-line bg-white p-[26px] text-left text-foreground transition-[translate,box-shadow,border-color] duration-[220ms] hover:-translate-y-[5px] hover:border-[#bcb1ee] hover:shadow-[0_20px_45px_rgba(85,76,130,.10)] max-[700px]:grid-cols-[52px_1fr] max-[700px]:p-5"
+            className="grid min-h-57.5 cursor-pointer project-card-columns gap-4.5 rounded-2xl border border-line bg-white p-6.5 text-left text-foreground transition-[translate,box-shadow,border-color] duration-200 hover:-translate-y-1 hover:border-[#bcb1ee] hover:shadow-lg max-mobile:p-5"
             key={project.title}
             type="button"
             onClick={() => setActive(project)}
             aria-label={`View details for ${project.title}`}
           >
             <div
-              className="grid size-[58px] place-items-center rounded-[14px] bg-[#f0edff] text-[28px] text-accent max-[700px]:size-12"
+              className="grid size-14.5 place-items-center rounded-xl bg-[#f0edff] text-2xl text-accent max-mobile:size-12"
               aria-hidden="true"
             >
               {projectIcon(project)}
             </div>
             <div>
-              <p className="mb-2 text-[11px] uppercase tracking-[.08em] text-muted">
+              <p className="mb-2 text-xs uppercase tracking-wider text-muted">
                 {project.period}
               </p>
-              <h3 className="mt-0 mb-[10px] text-xl">{project.title}</h3>
-              <p className="m-0 text-[13px] leading-[1.55] text-muted">
+              <h3 className="mt-0 mb-2.5 text-xl">{project.title}</h3>
+              <p className="m-0 text-sm leading-normal text-muted">
                 {project.summary}
               </p>
-              <div className="mt-4 flex flex-wrap gap-[7px]">
+              <div className="mt-4 flex flex-wrap gap-2">
                 {project.skills.map((skill) => (
                   <span
-                    className="rounded-full border border-[#e3e5ed] px-[9px] py-[5px] text-[10px] text-[#626a7b]"
+                    className="rounded-full border border-[#e3e5ed] px-2.5 py-1.5 text-xs text-[#626a7b]"
                     key={skill}
                   >
                     {skill}
@@ -77,7 +77,7 @@ export default function Projects() {
               </div>
             </div>
             <span
-              className="grid size-7 place-items-center rounded-full border border-line text-accent max-[700px]:hidden"
+              className="grid size-7 place-items-center rounded-full border border-line text-accent max-mobile:hidden"
               aria-hidden="true"
             >
               ↗
@@ -88,59 +88,59 @@ export default function Projects() {
 
       {active && (
         <div
-          className="fixed inset-0 z-50 grid place-items-center bg-[rgba(17,24,39,.48)] p-6 backdrop-blur-[8px]"
+          className="fixed inset-0 z-50 grid place-items-center bg-[rgba(17,24,39,.48)] p-6 backdrop-blur-sm"
           role="presentation"
           onMouseDown={(event) => {
             if (event.target === event.currentTarget) setActive(null);
           }}
         >
           <section
-            className="relative max-h-[90vh] w-[min(620px,100%)] overflow-y-auto rounded-[22px] bg-white p-[34px] shadow-[0_30px_100px_rgba(17,24,39,.25)] max-[700px]:px-5 max-[700px]:py-6"
+            className="relative modal-frame overflow-y-auto rounded-2xl bg-white p-8 shadow-2xl max-mobile:px-5 max-mobile:py-6"
             role="dialog"
             aria-modal="true"
             aria-labelledby="project-modal-title"
           >
             <button
-              className="absolute top-[14px] right-[18px] grid size-9 place-items-center rounded-full border-0 bg-[#f1f2f6] text-[25px] leading-none text-[#555d6d]"
+              className="absolute top-3.5 right-4.5 grid size-9 place-items-center rounded-full border-0 bg-[#f1f2f6] text-2xl leading-none text-[#555d6d]"
               type="button"
               onClick={() => setActive(null)}
               aria-label="Close project details"
             >
               ×
             </button>
-            <div className="flex items-center gap-4 pr-[34px]">
+            <div className="flex items-center gap-4 pr-8.5">
               <div
-                className="grid size-[58px] shrink-0 place-items-center rounded-[14px] bg-[#f0edff] text-[28px] text-accent"
+                className="grid size-14.5 shrink-0 place-items-center rounded-xl bg-[#f0edff] text-2xl text-accent"
                 aria-hidden="true"
               >
                 {projectIcon(active)}
               </div>
               <div>
-                <p className="mb-2 text-[11px] uppercase tracking-[.08em] text-muted">
+                <p className="mb-2 text-xs uppercase tracking-wider text-muted">
                   {active.period}
                 </p>
                 <h2
-                  className="m-0 text-[28px] max-[700px]:text-[22px]"
+                  className="m-0 text-2xl max-mobile:text-xl"
                   id="project-modal-title"
                 >
                   {active.title}
                 </h2>
               </div>
             </div>
-            <p className="mt-6 mb-0 leading-[1.7] text-muted">
+            <p className="mt-6 mb-0 leading-relaxed text-muted">
               {active.summary}
             </p>
-            <div className="mt-4 flex flex-wrap gap-[7px]">
+            <div className="mt-4 flex flex-wrap gap-2">
               {active.skills.map((skill) => (
                 <span
-                  className="rounded-full border border-[#e3e5ed] px-[9px] py-[5px] text-[10px] text-[#626a7b]"
+                  className="rounded-full border border-[#e3e5ed] px-2.5 py-1.5 text-xs text-[#626a7b]"
                   key={skill}
                 >
                   {skill}
                 </span>
               ))}
             </div>
-            <ul className="mt-6 mb-0 pl-5 leading-[1.75] list-disc text-[#4d5566] [&_li+li]:mt-[7px]">
+            <ul className="mt-6 mb-0 pl-5 leading-relaxed list-disc text-[#4d5566] [&_li+li]:mt-2">
               {active.details.map((detail) => (
                 <li key={detail}>{detail}</li>
               ))}
