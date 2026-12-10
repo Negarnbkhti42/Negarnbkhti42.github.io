@@ -36,20 +36,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             >
               NN
             </Link>
-            <div className="hidden gap-8 text-sm text-[#4b5565] [&_a:hover]:text-accent mobile:flex">
+            <div className="hidden gap-8 text-sm text-[#4b5565] [&_a:hover]:text-accent tablet:flex">
               <Link href="/experiences">Experience</Link>
               <Link href="/#skills">Skills</Link>
               <Link href="/#projects">Projects</Link>
             </div>
             <a
-              className="rounded-full border border-foreground px-3 py-2 text-sm font-bold transition-colors hover:bg-foreground hover:text-white mobile:px-4.5 mobile:py-2.5"
+              className="rounded-full border border-foreground px-3 py-2 text-sm font-bold transition-colors hover:bg-foreground hover:text-white tablet:px-4.5 tablet:py-2.5"
               href="mailto:negar.nobakhti01@gmail.com"
             >
               Let&apos;s talk
             </a>
           </nav>
           {children}
-          <footer className="footer-gutter flex min-h-75 w-full flex-col items-start justify-center gap-7 bg-[#171826] py-12 text-white mobile:min-h-65 mobile:flex-row mobile:items-center mobile:justify-between mobile:gap-0 mobile:py-15">
+          <footer className="footer-gutter flex min-h-75 w-full flex-col items-start justify-center gap-7 bg-[#171826] py-12 text-white tablet:min-h-65 tablet:flex-row tablet:items-center tablet:justify-between tablet:gap-0 tablet:py-15">
             <div>
               <p className="mb-2.5 text-[#b6b6c7]">
                 Have a project or opportunity?

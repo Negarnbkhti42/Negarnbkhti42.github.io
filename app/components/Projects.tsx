@@ -42,17 +42,17 @@ export default function Projects() {
 
   return (
     <>
-      <div className="grid grid-cols-1 gap-4.5 mobile:grid-cols-2">
+      <div className="grid grid-cols-1 gap-4.5 tablet:grid-cols-2">
         {projects.map((project) => (
           <button
-            className="grid min-h-57.5 cursor-pointer project-card-columns gap-4.5 rounded-2xl border border-line bg-white p-5 text-left text-foreground transition-[translate,box-shadow,border-color] duration-200 hover:-translate-y-1 hover:border-[#bcb1ee] hover:shadow-lg mobile:p-6.5"
+            className="grid min-h-57.5 cursor-pointer project-card-columns gap-4.5 rounded-2xl border border-line bg-white p-5 text-left text-foreground transition-[translate,box-shadow,border-color] duration-200 hover:-translate-y-1 hover:border-[#bcb1ee] hover:shadow-lg tablet:p-6.5"
             key={project.title}
             type="button"
             onClick={() => setActive(project)}
             aria-label={`View details for ${project.title}`}
           >
             <div
-              className="grid size-12 place-items-center rounded-xl bg-[#f0edff] text-2xl text-accent mobile:size-14.5"
+              className="grid size-12 place-items-center rounded-xl bg-[#f0edff] text-2xl text-accent tablet:size-14.5"
               aria-hidden="true"
             >
               {projectIcon(project)}
@@ -77,7 +77,7 @@ export default function Projects() {
               </div>
             </div>
             <span
-              className="hidden size-7 place-items-center rounded-full border border-line text-accent mobile:grid"
+              className="hidden size-7 place-items-center rounded-full border border-line text-accent tablet:grid"
               aria-hidden="true"
             >
               ↗
@@ -95,7 +95,7 @@ export default function Projects() {
           }}
         >
           <section
-            className="relative modal-frame overflow-y-auto rounded-2xl bg-white px-5 py-6 shadow-2xl mobile:p-8"
+            className="relative modal-frame overflow-y-auto rounded-2xl bg-white px-5 py-6 shadow-2xl tablet:p-8"
             role="dialog"
             aria-modal="true"
             aria-labelledby="project-modal-title"
@@ -120,7 +120,7 @@ export default function Projects() {
                   {active.period}
                 </p>
                 <h2
-                  className="m-0 text-xl mobile:text-2xl"
+                  className="m-0 text-xl tablet:text-2xl"
                   id="project-modal-title"
                 >
                   {active.title}

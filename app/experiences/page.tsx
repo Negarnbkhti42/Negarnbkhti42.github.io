@@ -3,8 +3,8 @@ import experiences from "../data/experiences.json";
 
 export default function ExperiencesPage() {
   return (
-    <main className="page-container scroll-mt-5 border-t border-line py-18 mobile:py-25">
-      <div className="mb-8 grid section-heading-columns items-end gap-2.5 mobile:mb-12 mobile:gap-0">
+    <main className="page-container scroll-mt-5 border-t border-line py-18 tablet:py-25">
+      <div className="mb-8 grid section-heading-columns items-end gap-2.5 tablet:mb-12 tablet:gap-0">
         <p className="mb-2 text-xs font-extrabold uppercase tracking-widest text-accent">
           01 / Career
         </p>

@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme inline {
-  --breakpoint-mobile: 43.75rem;
-  --breakpoint-tablet: 56.25rem;
+  --breakpoint-tablet: 43.75rem;
+  --breakpoint-desktop: 56.25rem;
   --text-footer: clamp(2rem, 4vw, 3.25rem);
   --text-hero: clamp(3.625rem, 7vw, 5.75rem);
   --text-section: clamp(2.625rem, 5vw, 4rem);
