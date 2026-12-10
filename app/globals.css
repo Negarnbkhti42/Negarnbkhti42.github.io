@@ -18,12 +18,12 @@
 }
 
 :root {
-  --layout-gutter: 1.5rem;
+  --layout-gutter: 1rem;
 }
 
-@media (max-width: 43.75rem) {
+@media (min-width: 43.75rem) {
   :root {
-    --layout-gutter: 1rem;
+    --layout-gutter: 1.5rem;
   }
 }
 
@@ -44,77 +44,81 @@
   max-height: 90vh;
 }
 
-@utility hero-columns {
-  grid-template-columns: minmax(0, 1fr) 24.375rem;
+.hero-columns {
+  grid-template-columns: minmax(0, 1fr);
+}
 
-  @media (max-width: 56.25rem) {
+.project-card-columns {
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+}
+
+.section-heading-columns {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.skills-columns {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.timeline-columns {
+  grid-template-columns: 1.125rem minmax(0, 1fr);
+}
+
+.profile-frame {
+  width: 14.375rem;
+  height: 18.75rem;
+}
+
+.portrait-ring {
+  width: 15.625rem;
+  height: 15.625rem;
+}
+
+@media (min-width: 43.75rem) {
+  .hero-columns {
     grid-template-columns: minmax(0, 1fr) 18.75rem;
   }
 
-  @media (max-width: 43.75rem) {
-    grid-template-columns: minmax(0, 1fr);
+  .project-card-columns {
+    grid-template-columns: 3.875rem minmax(0, 1fr) 1.75rem;
   }
-}
 
-@utility project-card-columns {
-  grid-template-columns: 3.875rem minmax(0, 1fr) 1.75rem;
-
-  @media (max-width: 43.75rem) {
-    grid-template-columns: 3.25rem minmax(0, 1fr);
+  .section-heading-columns {
+    grid-template-columns: 11.25rem minmax(0, 1fr);
   }
-}
 
-@utility section-heading-columns {
-  grid-template-columns: 11.25rem minmax(0, 1fr);
-
-  @media (max-width: 43.75rem) {
-    grid-template-columns: minmax(0, 1fr);
+  .timeline-columns {
+    grid-template-columns: 1.5rem minmax(0, 1fr);
   }
-}
 
-@utility skills-columns {
-  grid-template-columns: minmax(0, 1fr) 17.5rem;
-
-  @media (max-width: 56.25rem) {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-@utility timeline-columns {
-  grid-template-columns: 1.5rem minmax(0, 1fr);
-
-  @media (max-width: 43.75rem) {
-    grid-template-columns: 1.125rem minmax(0, 1fr);
-  }
-}
-
-@utility profile-frame {
-  width: 20.625rem;
-  height: 26.875rem;
-
-  @media (max-width: 56.25rem) {
+  .profile-frame {
     width: 17.5rem;
     height: 23.75rem;
   }
 
-  @media (max-width: 43.75rem) {
-    width: 14.375rem;
+  .portrait-ring {
+    width: 18.75rem;
     height: 18.75rem;
   }
 }
 
-@utility portrait-ring {
-  width: 21.875rem;
-  height: 21.875rem;
-
-  @media (max-width: 56.25rem) {
-    width: 18.75rem;
-    height: 18.75rem;
+@media (min-width: 56.25rem) {
+  .hero-columns {
+    grid-template-columns: minmax(0, 1fr) 24.375rem;
   }
 
-  @media (max-width: 43.75rem) {
-    width: 15.625rem;
-    height: 15.625rem;
+  .skills-columns {
+    grid-template-columns: minmax(0, 1fr) 17.5rem;
+  }
+
+  .profile-frame {
+    width: 20.625rem;
+    height: 26.875rem;
+  }
+
+  .portrait-ring {
+    width: 21.875rem;
+    height: 21.875rem;
   }
 }
 
