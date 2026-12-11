@@ -17,6 +17,11 @@
     "details": [
       "Built a program that extracts names, addresses, and phone numbers from text and masks personal information.",
       "Refined and optimized Persian named-entity recognition libraries to improve recognition results."
+    ],
+    "description": "This project was a part of the course 'Introduction to Natural Language Processing' at Sharif University of Technology. The project involved developing a tool to identify and mask sensitive personal information, including names, addresses, and phone numbers in Persian text using libraries for processing Persian language.",
+    "contributions": [
+      "Built an interface for easier interaction with the program.",
+      "Refined and optimized Persian named-entity recognition libraries to improve recognition results."
     ]
   },
   {
@@ -28,6 +33,11 @@
       "Created a query search engine over a medical database using classification and clustering methods.",
       "Compared boolean, TF-IDF, pre-trained transformer, and embedding-based retrieval methods.",
       "Built a web-based interface for searching and exploring results."
+    ],
+    "description": "This project was part of the course 'Introduction to Natural Language Processing' at Sharif University of Technology. The goal of the project was to learn to apply our knowledge on data classification methods onto a real use-case. Although developing an interface wasn't a requirement for the project, our team decided to build one to make the project more complete and usable for future use cases. The interface allows users to search for medical information and explore the results in a user-friendly manner.",
+    "contributions": [
+      "Took a share in developing the web interface for searching and exploring results",
+      "moderated the connection between the interface and the backend search engine by developing the REST API"
     ]
   },
   {
@@ -39,6 +49,7 @@
       "Conducted research to optimize the educational system and improve the student experience.",
       "Analyzed student feedback, interviews, and surveys to identify stakeholder pain points.",
       "Presented the redesigned interface and research findings to faculty with a clear impact rationale."
-    ]
+    ],
+    "description": "This project was a research-led redesign of the student-facing education system at Sharif University. The goal was to find a modern design for the website, which was created 10 years earlier and had not been updated since. The result of the project was an interface that prioritized easy navigation for students and tutors and accessibility, while also providing a modern and visually appealing design."
   }
 ]
