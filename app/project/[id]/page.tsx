@@ -20,40 +20,31 @@ export default async function ProjectDetails({
     return <div>Project not found</div>;
   }
   return (
-    <div className="grid gap-4.5">
-      <div className="flex items-center gap-4.5">
-        <div
-          className="grid size-12 place-items-center rounded-xl bg-accent-soft text-2xl text-accent tablet:size-14.5"
-          aria-hidden="true"
-        >
-          {getSkillIcon(project.skills[0])}
-        </div>
-        <div>
-          <h3 className="text-lg font-semibold tablet:text-xl">
-            {project.title}
-          </h3>
-          <p className="text-sm text-muted-foreground tablet:text-base">
-            {project.period}
-          </p>
-        </div>
-      </div>
-      <p className="text-sm text-muted-foreground tablet:text-base">
-        {project.summary}
-      </p>
-      <ul className="list-inside list-disc space-y-1 text-sm text-muted-foreground tablet:text-base">
-        {project.details.map((detail, index) => (
-          <li key={index}>{detail}</li>
-        ))}
-      </ul>
-      <div className="flex flex-wrap gap-2">
-        {project.skills.map((skill, index) => (
-          <span
-            key={index}
-            className="rounded-full border border-line px-2.5 py-1.5 text-xs text-muted-foreground"
-          >
-            {skill}
-          </span>
-        ))}
+    <div className="flex flex-col gap-10 py-10 tablet:py-18">
+      <header>
+        <h1 className="m-0 text-header tracking-tight">{project.title}</h1>
+      </header>
+      <div className="mx-6 flex flex-col gap-10 desktop:w-2/3">
+        <section className="grid gap-2.5">
+          <h2 className="text-section border-b border-line pb-2">
+            Description
+          </h2>
+          <p className="m-0 text-lg">{project.description}</p>
+        </section>
+        <section className="grid gap-2.5">
+          <h2 className="text-section border-b border-line pb-2">Tasks</h2>
+          <ul className="m-0 pl-5 list-inside list-disc text-lg">
+            {project.details.map((task, index) => (
+              <li key={index}>{task}</li>
+            ))}
+          </ul>
+          <p className="m-0 text-lg">Personal contributions:</p>
+          <ul className="m-0 pl-5 list-inside list-disc text-lg">
+            {project.contributions.map((contribution, index) => (
+              <li key={index}>{contribution}</li>
+            ))}
+          </ul>
+        </section>
       </div>
     </div>
   );
