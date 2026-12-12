@@ -1,17 +1,7 @@
-import { SiKotlin, SiPython, SiElasticsearch, SiJavascript } from "react-icons/si";
 import { JSX } from "react/jsx-runtime";
+import { skills } from "@/app/data/skills";
 
 export function getSkillIcon(skill: string): JSX.Element | null {
-    switch (skill) {
-        case "Kotlin":
-            return <SiKotlin />;
-        case "Python":
-            return <SiPython />;
-        case "Elasticsearch":
-            return <SiElasticsearch />;
-        case "JavaScript":
-            return <SiJavascript />;
-        default:
-            return null;
-    }
+  const skillData = skills.find((s) => s.name === skill);
+  return skillData ? skillData.icon : null;
 }
