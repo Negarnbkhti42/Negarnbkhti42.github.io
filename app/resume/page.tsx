@@ -7,7 +7,7 @@ export default function ResumePage() {
   return (
     <main className="scroll-mt-5 py-18 tablet:py-25">
       <header className="mb-12 grid section-heading-columns items-end gap-2.5 tablet:mb-20 tablet:gap-0">
-        <h1 className="m-0 text-section tracking-tight">Resum&eacute;</h1>
+        <h1 className="m-0 text-header tracking-tight">Resum&eacute;</h1>
         <p className="mb-2 text-xs font-extrabold uppercase tracking-widest text-accent">
           My professional experiences and achievements
         </p>
