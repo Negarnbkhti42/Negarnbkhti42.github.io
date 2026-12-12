@@ -4,9 +4,9 @@ import AchievementBox from "./AchievementBox";
 export default function Achievements() {
   return (
     <section aria-labelledby="achievements-heading">
-      <div className="mb-8 grid section-heading-columns items-end gap-2.5 tablet:mb-12 tablet:gap-0">
+      <div className="mb-4 grid section-heading-columns items-end gap-2.5 tablet:gap-0">
         <p className="mb-2 text-xs font-extrabold uppercase tracking-widest text-accent">
-          03 / Recognition
+          04 / Recognition
         </p>
         <h2
           className="m-0 text-section tracking-tight"
