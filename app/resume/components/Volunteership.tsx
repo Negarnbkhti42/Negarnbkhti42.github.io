@@ -1,4 +1,4 @@
-import volunteering from "../../data/volunteering.json";
+import volunteering from "@/app/data/volunteering.json";
 import VolunteershipBox from "./VolunteershipBox";
 
 export default function Volunteership() {

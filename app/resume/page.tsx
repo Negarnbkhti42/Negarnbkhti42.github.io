@@ -1,7 +1,7 @@
 import Experience from "./components/Experience";
 import Volunteership from "./components/Volunteership";
 import Achievements from "./components/Achievements";
-import experiences from "../data/experiences.json";
+import experiences from "@/app/data/experiences.json";
 
 export default function ResumePage() {
   return (
