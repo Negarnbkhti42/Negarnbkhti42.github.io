@@ -48,7 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               Let&apos;s talk
             </a>
           </nav>
-          {children}
+          <main className="page-container">{children}</main>
           <footer className="footer-gutter flex min-h-75 w-full flex-col items-start justify-center gap-7 bg-footer-background py-12 text-surface tablet:min-h-65 tablet:flex-row tablet:items-center tablet:justify-between tablet:gap-0 tablet:py-15">
             <div>
               <p className="mb-2.5 text-footer-muted">

@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <>
       <header
-        className="relative page-container grid hero-columns min-h-0 items-center gap-0 pt-13 pb-27.5 tablet:min-h-155 tablet:gap-17 tablet:pt-14 tablet:pb-23 desktop:gap-7.5"
+        className="relative grid hero-columns min-h-0 items-center gap-0 pt-13 pb-27.5 tablet:min-h-155 tablet:gap-17 tablet:pt-14 tablet:pb-23 desktop:gap-7.5"
         id="top"
       >
         <div className="relative z-2">
@@ -89,7 +89,7 @@ export default function Home() {
       </header>
 
       <section
-        className="page-container scroll-mt-5 border-t border-line py-18 tablet:py-25"
+        className="scroll-mt-5 border-t border-line py-18 tablet:py-25"
         id="skills"
       >
         <div className="mb-8 grid section-heading-columns items-end gap-2.5 tablet:mb-12 tablet:gap-0">

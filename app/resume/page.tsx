@@ -5,7 +5,7 @@ import experiences from "@/app/data/experiences.json";
 
 export default function ResumePage() {
   return (
-    <main className="page-container scroll-mt-5 border-t border-line py-18 tablet:py-25">
+    <main className="scroll-mt-5 py-18 tablet:py-25">
       <header className="mb-12 grid section-heading-columns items-end gap-2.5 tablet:mb-20 tablet:gap-0">
         <h1 className="m-0 text-section tracking-tight">Resum&eacute;</h1>
         <p className="mb-2 text-xs font-extrabold uppercase tracking-widest text-accent">
