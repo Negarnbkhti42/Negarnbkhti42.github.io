@@ -6,7 +6,7 @@
     "skills": ["Kotlin", "Mobile programming"],
     "summary": "An Android application for browsing and managing book commerce and library activities.",
     "details": [
-      "Designed and built an Android mobile application using Kotlin.",
+      "An Android mobile application was designed and built using Kotlin",
       "Applied mobile programming principles and Android development patterns in a complete hands-on project."
     ]
   },
@@ -17,14 +17,10 @@
     "skills": ["Python", "Numpy", "Pandas", "NLTK", "NLP"],
     "summary": "NLP tooling that identifies and masks sensitive personal information in Persian text.",
     "details": [
-      "Built a program that extracts names, addresses, and phone numbers from text and masks personal information.",
-      "Refined and optimized Persian named-entity recognition libraries to improve recognition results."
+      "We built a program using the persian language library Hazm to tokenize the text and masks personal information.",
+      "I Refined and optimized the library to improve recognition results."
     ],
-    "description": "This project was a part of the course 'Introduction to Natural Language Processing' at Sharif University of Technology. The project involved developing a tool to identify and mask sensitive personal information, including names, addresses, and phone numbers in Persian text using libraries for processing Persian language.",
-    "contributions": [
-      "Built an interface for easier interaction with the program.",
-      "Refined and optimized Persian named-entity recognition libraries to improve recognition results."
-    ]
+    "description": "This project was a part of the course 'Introduction to Natural Language Processing' at Sharif University of Technology. The project involved developing a tool to identify and mask sensitive personal information, including names, addresses, and phone numbers in Persian text using libraries for processing Persian language."
   },
   {
     "id": "health-info-search-engine",
@@ -35,13 +31,10 @@
     "details": [
       "Created a query search engine over a medical database using classification and clustering methods.",
       "Compared boolean, TF-IDF, pre-trained transformer, and embedding-based retrieval methods.",
-      "Built a web-based interface for searching and exploring results."
-    ],
-    "description": "This project was part of the course 'Introduction to Natural Language Processing' at Sharif University of Technology. The goal of the project was to learn to apply our knowledge on data classification methods onto a real use-case. Although developing an interface wasn't a requirement for the project, our team decided to build one to make the project more complete and usable for future use cases. The interface allows users to search for medical information and explore the results in a user-friendly manner.",
-    "contributions": [
-      "Took a share in developing the web interface for searching and exploring results",
+      "Built a web-based interface for searching and exploring results.",
       "moderated the connection between the interface and the backend search engine by developing the REST API"
-    ]
+    ],
+    "description": "This project was part of the course 'Introduction to Natural Language Processing' at Sharif University of Technology. The goal of the project was to learn to apply our knowledge on data classification methods onto a real use-case. Although developing an interface wasn't a requirement for the project, our team decided to build one to make the project more complete and usable for future use cases. The interface allows users to search for medical information and explore the results in a user-friendly manner."
   },
   {
     "id": "sharif-education-system",
@@ -62,6 +55,6 @@
     "period": "Apr 2024 - June 2024",
     "skills": ["React", "Redux", "Storybook"],
     "summary": "Development of the driver route forecast feature in Tapsi's map component",
-    "description": ""
+    "description": "A feature present in many ride-hailing applications is the ability to project the route of a ride on the map, which was missing in Tapsi's map component. The decision to develop this feature was made by the product team to decrease the user's cancellation rate and improve the ride experience. I took ownership of developing this feature in iterative collaboration with the product and design teams as I researched technical solutions and limitations."
   }
 ]
