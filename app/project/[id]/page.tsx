@@ -1,5 +1,4 @@
 import { getProjectById } from "@/app/lib/projects";
-import { getSkillIcon } from "@/app/lib/skills";
 import projects from "@/app/data/projects.json";
 
 export function generateStaticParams() {
@@ -24,6 +23,16 @@ export default async function ProjectDetails({
       <header>
         <h1 className="m-0 text-header tracking-tight">{project.title}</h1>
         <p className="m-0 text-sm text-muted">{project.period}</p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          {project.skills.map((skill) => (
+            <span
+              className="rounded-full border border-accent px-2.5 py-1.5 text-xs text-accent-dark"
+              key={skill}
+            >
+              {skill}
+            </span>
+          ))}
+        </div>
       </header>
       <div className="mx-6 flex flex-col gap-10 desktop:w-2/3">
         <section className="grid gap-2.5">

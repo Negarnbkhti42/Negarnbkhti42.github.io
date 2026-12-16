@@ -24,7 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full scroll-smooth antialiased`}
     >
-      <body className="m-0 min-h-full bg-background font-body text-foreground">
+      <body className="m-0 min-h-full bg-background font-body text-foreground text-justify">
         <div className="w-full overflow-hidden">
           <nav
             className="page-container flex h-19 items-center justify-between border-b border-line"
@@ -37,8 +37,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               NN
             </Link>
             <div className="hidden gap-8 text-sm text-muted [&_a:hover]:text-accent tablet:flex">
-              <Link href="/resume">Resum&eacute;</Link>
+              <Link href="/">About</Link>
               <Link href="/#skills">Skills</Link>
+              <Link href="/resume">Resum&eacute;</Link>
               <Link href="/#projects">Projects</Link>
             </div>
             <a
