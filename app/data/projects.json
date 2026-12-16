@@ -5,10 +5,11 @@
     "period": "Oct 2021 - Mar 2022",
     "skills": ["Kotlin", "Mobile programming"],
     "summary": "An Android application for browsing and managing book commerce and library activities.",
-    "details": [
+    "tasks": [
       "An Android mobile application was designed and built using Kotlin",
       "Applied mobile programming principles and Android development patterns in a complete hands-on project."
-    ]
+    ],
+    "description": "This mobile application was built as the final project for evaluation of the course 'Mobile programming' at Sharif University of Technology. The project involved developing an Android app using Kotlin for selling books. It contained features such as ordering and purchasing, reviewing and commenting on books."
   },
   {
     "id": "personal-info-masking",
@@ -16,7 +17,7 @@
     "period": "Feb 2022 - Apr 2023",
     "skills": ["Python", "Numpy", "Pandas", "NLTK", "NLP"],
     "summary": "NLP tooling that identifies and masks sensitive personal information in Persian text.",
-    "details": [
+    "tasks": [
       "We built a program using the persian language library Hazm to tokenize the text and masks personal information.",
       "I Refined and optimized the library to improve recognition results."
     ],
@@ -28,7 +29,7 @@
     "period": "Apr 2023 - Jun 2023",
     "skills": ["Python", "Scikit-learn", "NLTK", "Elasticsearch"],
     "summary": "A medical information search engine combining classification, clustering, and a web interface.",
-    "details": [
+    "tasks": [
       "Created a query search engine over a medical database using classification and clustering methods.",
       "Compared boolean, TF-IDF, pre-trained transformer, and embedding-based retrieval methods.",
       "Built a web-based interface for searching and exploring results.",
@@ -42,7 +43,7 @@
     "period": "Mar 2023 - Sep 2023",
     "skills": ["JavaScript", "PHP", "UX research", "UX design"],
     "summary": "A research-led redesign of the student-facing education system at Sharif University.",
-    "details": [
+    "tasks": [
       "Conducted research to optimize the educational system and improve the student experience.",
       "Analyzed student feedback, interviews, and surveys to identify stakeholder pain points.",
       "Presented the redesigned interface and research findings to faculty with a clear impact rationale."
