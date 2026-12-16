@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Software development",
+    "organization": "Foodsharing.de",
+    "location": "Siegen, Germany",
+    "year": "2026",
+    "description": "Contributed to the open-source project as part of a grassroots food-sharing movement. Assisted with API documentation updates and fixing and discussing reported platform issues."
+  },
+  {
+    "title": "Student volunteer",
+    "organization": "Aarhus Conference 2025",
+    "location": "Aarhus, Denmark",
+    "year": "2025",
+    "description": "Helped organize the conference on “Computing X Crisis” and took part in talks and workshops about critical concerns surrounding the effects of computing technology."
+  },
+  {
+    "title": "Front-end technical staff",
+    "organization": "Winter Seminar Series (WSS)",
+    "location": "Tehran, Iran",
+    "year": "2023",
+    "description": "Upgraded the website's performance and refreshed its theme for the new season. Reduced page load time and created a basic design system for the 8th WSS, organized by Sharif University's student scientific chapter."
+  },
+  {
+    "title": "Presenter",
+    "organization": "Sharif Cognitive Sciences Community (Shenasa)",
+    "location": "Tehran, Iran",
+    "year": "2021",
+    "description": "Presented an article on recursive memory function at an event exploring human brain cognition for developing AI."
+  }
+]

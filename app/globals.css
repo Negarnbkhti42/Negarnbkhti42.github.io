@@ -1,13 +1,149 @@
 @import "tailwindcss";
 
 @theme inline {
+  --breakpoint-tablet: 43.75rem;
+  --breakpoint-desktop: 56.25rem;
+  --text-footer: clamp(2rem, 4vw, 3.25rem);
+  --text-hero: clamp(3.625rem, 7vw, 5.75rem);
+  --text-header: clamp(2.625rem, 5vw, 4rem);
+  --text-section: clamp(2rem, 4vw, 2.5rem);
   --color-background: #f6f7fb;
+  --color-surface: #ffffff;
   --color-foreground: #111827;
   --color-muted: #697386;
-  --color-accent: #7c63e7;
-  --color-accent-dark: #6350c9;
+  --color-accent: #6350c9;
+  --color-accent-dark: #5140ad;
+  --color-accent-soft: #f1effd;
   --color-line: #dde1ea;
+  --color-status: #347f50;
+  --color-overlay: rgb(17 24 39 / 48%);
+  --color-footer-background: #171826;
+  --color-footer-muted: #b6b6c7;
   --font-body: "Manrope", Arial, Helvetica, sans-serif;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  --layout-gutter: 1rem;
+  letter-spacing: 0.05em;
+}
+
+@layer base {
+  ul {
+    list-style-type: disc;
+  }
+
+  li::marker {
+    color: var(--color-accent);
+  }
+}
+
+@media (min-width: 43.75rem) {
+  :root {
+    --layout-gutter: 1.5rem;
+  }
+}
+
+@utility page-container {
+  width: min(70rem,
+      calc(100% - var(--layout-gutter) - var(--layout-gutter)));
+  margin-inline: auto;
+}
+
+@utility footer-gutter {
+  padding-inline: max(calc(var(--layout-gutter) + var(--layout-gutter)),
+      calc((100% - 70rem) / 2));
+}
+
+@utility modal-frame {
+  width: 100%;
+  max-width: 38.75rem;
+  max-height: 90vh;
+}
+
+.hero-columns {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.project-card-columns {
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+}
+
+.section-heading-columns {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.skills-columns {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.timeline-columns {
+  grid-template-columns: 1.125rem minmax(0, 1fr);
+}
+
+.profile-frame {
+  width: 14.375rem;
+  height: 18.75rem;
+}
+
+.portrait-ring {
+  width: 15.625rem;
+  height: 15.625rem;
+}
+
+@media (min-width: 43.75rem) {
+  .hero-columns {
+    grid-template-columns: minmax(0, 1fr) 18.75rem;
+  }
+
+  .project-card-columns {
+    grid-template-columns: 3.875rem minmax(0, 1fr) 1.75rem;
+  }
+
+  .section-heading-columns {
+    grid-template-columns: 11.25rem minmax(0, 1fr);
+  }
+
+  .timeline-columns {
+    grid-template-columns: 1.5rem minmax(0, 1fr);
+  }
+
+  .profile-frame {
+    width: 17.5rem;
+    height: 23.75rem;
+  }
+
+  .portrait-ring {
+    width: 18.75rem;
+    height: 18.75rem;
+  }
+}
+
+@media (min-width: 56.25rem) {
+  .hero-columns {
+    grid-template-columns: minmax(0, 1fr) 24.375rem;
+  }
+
+  .skills-columns {
+    grid-template-columns: minmax(0, 1fr) 17.5rem;
+  }
+
+  .profile-frame {
+    width: 20.625rem;
+    height: 26.875rem;
+  }
+
+  .portrait-ring {
+    width: 21.875rem;
+    height: 21.875rem;
+  }
+}
+
+@utility portrait-shape {
+  border-radius: 48% 48% 1.125rem 1.125rem;
+}
+
+@utility object-portrait {
+  object-position: center 18%;
 }
