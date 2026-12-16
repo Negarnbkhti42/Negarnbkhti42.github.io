@@ -20,7 +20,7 @@ export default function Projects() {
         <Link
           className="grid min-h-57.5 cursor-pointer project-card-columns gap-4.5 rounded-2xl border border-line bg-surface p-5 text-left text-foreground transition-[translate,box-shadow,border-color] duration-200 hover:-translate-y-1 hover:border-accent-soft hover:shadow-lg tablet:p-6.5"
           key={project.title}
-          href={`/project/${project.id}`}
+          href={`/projects/${project.id}`}
           aria-label={`View details for ${project.title}`}
         >
           <div

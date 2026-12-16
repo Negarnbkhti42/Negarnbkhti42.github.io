@@ -24,10 +24,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full scroll-smooth antialiased`}
     >
-      <body className="m-0 min-h-full bg-background font-body text-foreground text-justify">
-        <div className="w-full overflow-hidden">
+      <body className="m-0 min-h-dvh bg-background font-body text-foreground">
+        <div className="w-full min-h-dvh flex flex-col overflow-hidden">
           <nav
-            className="page-container flex h-19 items-center justify-between border-b border-line"
+            className="page-container shrink-0 flex h-19 items-center justify-between border-b border-line"
             aria-label="Primary navigation"
           >
             <Link
@@ -49,8 +49,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               Let&apos;s talk
             </a>
           </nav>
-          <main className="page-container">{children}</main>
-          <footer className="footer-gutter flex min-h-75 w-full flex-col items-start justify-center gap-7 bg-footer-background py-12 text-surface tablet:min-h-65 tablet:flex-row tablet:items-center tablet:justify-between tablet:gap-0 tablet:py-15">
+          <main className="page-container grow-1 shrink-0 basis-auto">
+            {children}
+          </main>
+          <footer className="footer-gutter shrink-0 flex min-h-75 w-full flex-col items-start justify-center gap-7 bg-footer-background py-12 text-surface tablet:min-h-65 tablet:flex-row tablet:items-center tablet:justify-between tablet:gap-0 tablet:py-15">
             <div>
               <p className="mb-2.5 text-footer-muted">
                 Have a project or opportunity?

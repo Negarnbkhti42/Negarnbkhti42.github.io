@@ -41,14 +41,16 @@ export default async function ProjectDetails({
           </h2>
           <p className="m-0 text-lg">{project.description}</p>
         </section>
-        <section className="grid gap-2.5">
-          <h2 className="text-section border-b border-line pb-2">Tasks</h2>
-          <ul className="m-0 pl-5 flex flex-col gap-4 list-inside text-lg">
-            {project.tasks?.map((task, index) => (
-              <li key={index}>{task}</li>
-            ))}
-          </ul>
-        </section>
+        {project.tasks && (
+          <section className="grid gap-2.5">
+            <h2 className="text-section border-b border-line pb-2">Tasks</h2>
+            <ul className="m-0 pl-5 flex flex-col gap-4 list-inside text-lg">
+              {project.tasks?.map((task, index) => (
+                <li key={index}>{task}</li>
+              ))}
+            </ul>
+          </section>
+        )}
       </div>
     </div>
   );

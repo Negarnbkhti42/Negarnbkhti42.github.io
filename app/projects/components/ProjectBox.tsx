@@ -58,7 +58,7 @@ export default function ProjectBox({ project }: Readonly<ProjectBoxProps>) {
 
         <Link
           className="mt-5 inline-flex w-fit items-center gap-3 rounded-full bg-accent px-4.5 py-2.5 text-sm font-bold text-surface transition-[translate,background-color] duration-200 hover:-translate-y-0.5 hover:bg-accent-dark"
-          href={`/project/${project.id}`}
+          href={`/projects/${project.id}`}
           aria-label={`View full details for ${project.title}`}
         >
           Full details <span aria-hidden="true">&rarr;</span>
