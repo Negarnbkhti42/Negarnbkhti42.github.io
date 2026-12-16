@@ -145,7 +145,7 @@ export default function Home() {
           <p className="mb-2 text-xs font-extrabold uppercase tracking-widest text-accent">
             02 / Selected work
           </p>
-          <h2 className="m-0 text-section tracking-tight">Projects</h2>
+          <h2 className="m-0 text-section tracking-tight">Featured Projects</h2>
         </div>
         <Projects />
       </section>

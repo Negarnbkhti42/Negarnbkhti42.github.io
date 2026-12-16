@@ -1,30 +1,21 @@
 [
   {
-    "id": "book-commerce-library-app",
-    "title": "Book Commerce & Library App",
-    "period": "Oct 2021 - Mar 2022",
-    "skills": ["Kotlin", "Mobile programming"],
-    "summary": "An Android application for browsing and managing book commerce and library activities.",
-    "tasks": [
-      "An Android mobile application was designed and built using Kotlin",
-      "Applied mobile programming principles and Android development patterns in a complete hands-on project."
-    ],
-    "description": "This mobile application was built as the final project for evaluation of the course 'Mobile programming' at Sharif University of Technology. The project involved developing an Android app using Kotlin for selling books. It contained features such as ordering and purchasing, reviewing and commenting on books."
-  },
-  {
-    "id": "personal-info-masking",
-    "title": "Personal Info Masking",
-    "period": "Feb 2022 - Apr 2023",
-    "skills": ["Python", "Numpy", "Pandas", "NLTK", "NLP"],
-    "summary": "NLP tooling that identifies and masks sensitive personal information in Persian text.",
-    "tasks": [
-      "We built a program using the persian language library Hazm to tokenize the text and masks personal information.",
-      "I Refined and optimized the library to improve recognition results."
-    ],
-    "description": "This project was a part of the course 'Introduction to Natural Language Processing' at Sharif University of Technology. The project involved developing a tool to identify and mask sensitive personal information, including names, addresses, and phone numbers in Persian text using libraries for processing Persian language."
+    "id": "tapsi-route-forecast",
+    "featured": true,
+    "title": "Tapsi route forecast",
+    "period": "Apr 2024 - June 2024",
+    "skills": ["React", "Redux", "Storybook"],
+    "summary": "Development of the driver route forecast feature in Tapsi's map component",
+    "description": "A feature present in many ride-hailing applications is the ability to project the route of a ride on the map, which was missing in Tapsi's map component. The decision to develop this feature was made by the product team to decrease the user's cancellation rate and improve the ride experience. I took ownership of developing this feature in iterative collaboration with the product and design teams as I researched technical solutions and limitations.",
+    "challenges": [
+      "While this feature wasn't new in the context of ride-hailing apps and the overall aspects of it were clear to us, we couldn't find any similar examples of it on WebApp infrastructure. As a result, the first phase of the project was conducting research on existing technologies. During this phase regular communication with the production and development teams about requirements and capabilities was necessary to ensure that all stakeholders are on the same page.",
+      "This Project turned out to be one of the most logic-heavy features on the client side as illustrating and animating the location of the driver and the forecast route required a variety of mathematical calculations. To ensure that the extra calculations wouldn't affect the user experience of the WebApp, optimized state management was required to avoid redundant value calculations",
+      "Aside from keeping the performance high, proper state management and component separation throughout development was also essential to keep the codebase readable and maintainable. To achieve this goal, an update for the old state management architecture of the map component was also required. The team managed to redesign and improve the old code along with the development of the new feature through appropriate task division and timeline planning of the cycles."
+    ]
   },
   {
     "id": "health-info-search-engine",
+    "featured": true,
     "title": "Health Information Search Engine",
     "period": "Apr 2023 - Jun 2023",
     "skills": ["Python", "Scikit-learn", "NLTK", "Elasticsearch"],
@@ -38,7 +29,21 @@
     "description": "This project was part of the course 'Introduction to Natural Language Processing' at Sharif University of Technology. The goal of the project was to learn to apply our knowledge on data classification methods onto a real use-case. Although developing an interface wasn't a requirement for the project, our team decided to build one to make the project more complete and usable for future use cases. The interface allows users to search for medical information and explore the results in a user-friendly manner."
   },
   {
+    "id": "personal-info-masking",
+    "featured": true,
+    "title": "Personal Info Masking",
+    "period": "Feb 2022 - Apr 2023",
+    "skills": ["Python", "Numpy", "Pandas", "NLTK", "NLP"],
+    "summary": "NLP tooling that identifies and masks sensitive personal information in Persian text.",
+    "tasks": [
+      "We built a program using the persian language library Hazm to tokenize the text and masks personal information.",
+      "I Refined and optimized the library to improve recognition results."
+    ],
+    "description": "This project was a part of the course 'Introduction to Natural Language Processing' at Sharif University of Technology. The project involved developing a tool to identify and mask sensitive personal information, including names, addresses, and phone numbers in Persian text using libraries for processing Persian language."
+  },
+  {
     "id": "sharif-education-system",
+    "featured": true,
     "title": "Sharif University Education System",
     "period": "Mar 2023 - Sep 2023",
     "skills": ["JavaScript", "PHP", "UX research", "UX design"],
@@ -51,11 +56,15 @@
     "description": "This project was a research-led redesign of the student-facing education system at Sharif University. The goal was to find a modern design for the website, which was created 10 years earlier and had not been updated since. The result of the project was an interface that prioritized easy navigation for students and tutors and accessibility, while also providing a modern and visually appealing design."
   },
   {
-    "id": "tapsi-route-forecast",
-    "title": "Tapsi route forecast",
-    "period": "Apr 2024 - June 2024",
-    "skills": ["React", "Redux", "Storybook"],
-    "summary": "Development of the driver route forecast feature in Tapsi's map component",
-    "description": "A feature present in many ride-hailing applications is the ability to project the route of a ride on the map, which was missing in Tapsi's map component. The decision to develop this feature was made by the product team to decrease the user's cancellation rate and improve the ride experience. I took ownership of developing this feature in iterative collaboration with the product and design teams as I researched technical solutions and limitations."
+    "id": "book-commerce-library-app",
+    "title": "Book Commerce & Library App",
+    "period": "Oct 2021 - Mar 2022",
+    "skills": ["Kotlin", "Mobile programming"],
+    "summary": "An Android application for browsing and managing book commerce and library activities.",
+    "tasks": [
+      "An Android mobile application was designed and built using Kotlin",
+      "Applied mobile programming principles and Android development patterns in a complete hands-on project."
+    ],
+    "description": "This mobile application was built as the final project for evaluation of the course 'Mobile programming' at Sharif University of Technology. The project involved developing an Android app using Kotlin for selling books. It contained features such as ordering and purchasing, reviewing and commenting on books."
   }
 ]

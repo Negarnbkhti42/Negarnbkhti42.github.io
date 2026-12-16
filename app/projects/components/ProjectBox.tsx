@@ -40,7 +40,7 @@ export default function ProjectBox({ project }: Readonly<ProjectBoxProps>) {
       <div className="flex flex-col border-t border-line pt-5 tablet:border-t-0 tablet:border-l tablet:pt-0 tablet:pl-6">
         <h3 className="mb-3 text-base font-bold">Tasks</h3>
         {project.tasks?.length ? (
-          <ul className="m-0 flex-1 pl-5 text-sm leading-relaxed text-muted marker:text-accent">
+          <ul className="m-0 flex-1 pl-5 text-sm leading-relaxed text-muted">
             {project.tasks.map((task, index) => (
               <li
                 className="mb-2 last:mb-0"

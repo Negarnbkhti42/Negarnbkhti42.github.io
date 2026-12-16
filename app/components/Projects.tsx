@@ -3,6 +3,7 @@
 import projects from "@/app/data/projects.json";
 import Link from "next/dist/client/link";
 import { getSkillIcon } from "@/app/lib/skills";
+import { useMemo } from "react";
 
 export interface Project {
   id: string;
@@ -14,9 +15,14 @@ export interface Project {
 }
 
 export default function Projects() {
+  const featuredProjects = useMemo(
+    () => projects.filter((project) => project.featured),
+    [],
+  );
+
   return (
     <div className="grid grid-cols-1 gap-4.5 tablet:grid-cols-2">
-      {projects.map((project) => (
+      {featuredProjects.map((project) => (
         <Link
           className="grid min-h-57.5 cursor-pointer project-card-columns gap-4.5 rounded-2xl border border-line bg-surface p-5 text-left text-foreground transition-[translate,box-shadow,border-color] duration-200 hover:-translate-y-1 hover:border-accent-soft hover:shadow-lg tablet:p-6.5"
           key={project.title}
