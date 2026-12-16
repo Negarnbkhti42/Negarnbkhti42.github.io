@@ -40,7 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <Link href="/">About</Link>
               <Link href="/#skills">Skills</Link>
               <Link href="/resume">Resum&eacute;</Link>
-              <Link href="/project">Projects</Link>
+              <Link href="/projects">Projects</Link>
             </div>
             <a
               className="rounded-full border border-foreground px-3 py-2 text-sm font-bold transition-colors hover:bg-foreground hover:text-surface tablet:px-4.5 tablet:py-2.5"
