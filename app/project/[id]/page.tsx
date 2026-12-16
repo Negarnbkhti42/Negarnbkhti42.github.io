@@ -26,7 +26,7 @@ export default async function ProjectDetails({
         <div className="mt-4 flex flex-wrap gap-2">
           {project.skills.map((skill) => (
             <span
-              className="rounded-full border border-accent px-2.5 py-1.5 text-xs text-accent-dark"
+              className="rounded-full border border-accent/20 bg-accent-soft px-2.5 py-1.5 text-xs font-bold text-accent-dark"
               key={skill}
             >
               {skill}
@@ -43,7 +43,7 @@ export default async function ProjectDetails({
         </section>
         <section className="grid gap-2.5">
           <h2 className="text-section border-b border-line pb-2">Tasks</h2>
-          <ul className="m-0 pl-5 flex flex-col gap-4 list-inside list-disc text-lg">
+          <ul className="m-0 pl-5 flex flex-col gap-4 list-inside text-lg">
             {project.tasks?.map((task, index) => (
               <li key={index}>{task}</li>
             ))}

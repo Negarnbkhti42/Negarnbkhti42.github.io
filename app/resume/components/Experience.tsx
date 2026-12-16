@@ -23,7 +23,7 @@ export default function Experience(props: Readonly<ExperienceProps>) {
             {props.startDate} - {props.endDate || "Present"}
           </p>
         </div>
-        <ul className="mt-4.5 mb-0 pl-4.5 list-disc text-sm leading-relaxed text-muted [&_li+li]:mt-1">
+        <ul className="mt-4.5 mb-0 pl-4.5 text-sm leading-relaxed marker:text-black text-muted [&_li+li]:mt-1">
           {props.description?.map((item, index) => (
             <li key={index}>{item}</li>
           ))}

@@ -29,6 +29,16 @@
   letter-spacing: 0.05em;
 }
 
+@layer base {
+  ul {
+    list-style-type: disc;
+  }
+
+  li::marker {
+    color: var(--color-accent);
+  }
+}
+
 @media (min-width: 43.75rem) {
   :root {
     --layout-gutter: 1.5rem;
