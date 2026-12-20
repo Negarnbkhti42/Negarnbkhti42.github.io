@@ -22,9 +22,9 @@ export default function Home() {
             <span className="size-2 rounded-full bg-status" /> Available for
             opportunities
           </p>
-          <h1 className="m-0 text-6xl leading-none font-medium tracking-tighter tablet:text-hero">
+          <h1 className="m-0 text-6xl leading-[0.9] font-medium tracking-tighter tablet:text-hero">
             Negar{" "}
-            <strong className="block font-extrabold text-accent">
+            <strong className="block font-extrabold text-accent pl-4">
               Nobakhti
             </strong>
           </h1>
