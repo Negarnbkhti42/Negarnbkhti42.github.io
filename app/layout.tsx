@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Noto_Sans } from "next/font/google";
 import "./globals.css";
 import Link from "next/dist/client/link";
 
@@ -13,6 +13,11 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const notoSans = Noto_Sans({
+  variable: "--font-noto-sans",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
   title: "Negar Nobakhti",
   description: "Negar Nobakhti's personal portfolio",
@@ -22,9 +27,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full scroll-smooth antialiased`}
+      className={`${notoSans.variable} h-full scroll-smooth antialiased`}
     >
-      <body className="m-0 min-h-dvh bg-background font-body text-foreground">
+      <body className="m-0 min-h-dvh bg-background text-foreground">
         <div className="w-full min-h-dvh flex flex-col overflow-hidden">
           <nav
             className="page-container shrink-0 flex h-19 items-center justify-between border-b border-line"

@@ -19,8 +19,7 @@
   --color-overlay: rgb(17 24 39 / 48%);
   --color-footer-background: #171826;
   --color-footer-muted: #b6b6c7;
-  --font-body: "Manrope", Arial, Helvetica, sans-serif;
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-noto-sans), sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
@@ -72,6 +71,7 @@
 
 .section-heading-columns {
   grid-template-columns: minmax(0, 1fr);
+  line-height: 1.75;
 }
 
 .skills-columns {
