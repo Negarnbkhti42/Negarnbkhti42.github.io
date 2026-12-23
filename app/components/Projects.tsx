@@ -21,7 +21,7 @@ export default function Projects() {
   );
 
   return (
-    <div className="grid grid-cols-1 gap-4.5 tablet:grid-cols-2">
+    <div className="grid grid-cols-1 gap-4.5 desktop:grid-cols-2">
       {featuredProjects.map((project) => (
         <Link
           className="grid min-h-57.5 cursor-pointer project-card-columns gap-4.5 rounded-2xl border border-line bg-surface p-5 text-left text-foreground transition-[translate,box-shadow,border-color] duration-200 hover:-translate-y-1 hover:border-accent-soft hover:shadow-lg tablet:p-6.5"

@@ -1,23 +1,24 @@
 @import "tailwindcss";
 
 @theme inline {
+
   --breakpoint-tablet: 43.75rem;
   --breakpoint-desktop: 56.25rem;
-  --text-footer: clamp(2rem, 4vw, 3.25rem);
   --text-hero: clamp(3.625rem, 7vw, 5.75rem);
+  --text-footer: clamp(2rem, 4vw, 3.25rem);
   --text-header: clamp(2.625rem, 5vw, 4rem);
   --text-section: clamp(2rem, 4vw, 2.5rem);
-  --color-background: #f6f7fb;
+  --color-background: #F5F5F5;
   --color-surface: #ffffff;
-  --color-foreground: #111827;
+  --color-foreground: #324b4f;
   --color-muted: #697386;
-  --color-accent: #6350c9;
-  --color-accent-dark: #5140ad;
-  --color-accent-soft: #f1effd;
+  --color-accent: #2098b8;
+  --color-accent-dark: #005d7a;
+  --color-accent-soft: #e6f4f1;
   --color-line: #dde1ea;
   --color-status: #347f50;
   --color-overlay: rgb(17 24 39 / 48%);
-  --color-footer-background: #171826;
+  --color-footer-background: #002939;
   --color-footer-muted: #b6b6c7;
   --font-sans: var(--font-noto-sans), sans-serif;
   --font-mono: var(--font-geist-mono);
