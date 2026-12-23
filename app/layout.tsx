@@ -17,6 +17,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${notoSans.variable} h-full scroll-smooth antialiased`}
     >
       <body className="m-0 min-h-dvh bg-background text-foreground">
