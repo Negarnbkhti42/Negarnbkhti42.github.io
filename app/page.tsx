@@ -14,57 +14,59 @@ export default function Home() {
   return (
     <>
       <header
-        className="relative grid hero-columns min-h-0 items-center gap-0 pt-13 pb-27.5 tablet:min-h-155 tablet:gap-17 tablet:pt-14 tablet:pb-23 desktop:gap-7.5"
+        className="relative flex flex-col min-h-0 items-center gap-0 pt-13 pb-27.5 tablet:min-h-155 tablet:gap-17 tablet:pt-14 tablet:pb-23 desktop:gap-7.5"
         id="top"
       >
-        <div className="relative z-2">
-          <h1 className="m-0 flex items-end text-lg font-medium tracking-tighter">
-            Hi, I'm{" "}
-            <strong className="block text-4xl font-extrabold text-accent pl-2 tablet:text-6xl">
-              Negar
-            </strong>
-          </h1>
-          <p className="mt-6 mb-3 text-base leading-normal font-bold">
-            Web developer · HCI specialist
-          </p>
-          <p className="m-0 max-w-140 text-base leading-relaxed text-muted">
-            I am passionate about creating usable, impactful, and maintainable
-            digital systems through thoughtful problem identification,
-            user-centered design, and close team collaboration.
-          </p>
-          <p className="my-6 flex items-center gap-2.5 text-sm uppercase tracking-widest text-muted">
-            <span className="size-2 rounded-full bg-status" /> Available for
-            opportunities
-          </p>
-          <div className="mt-7.5 flex items-center gap-6">
-            <a
-              className="inline-flex items-center justify-center gap-5 rounded-full bg-foreground py-4 pr-5 pl-6 text-sm font-bold text-surface transition-[translate,background-color] duration-200 hover:-translate-y-0.5 hover:bg-accent-dark"
-              href="#projects"
-            >
-              Explore my work{" "}
-              <span className="grid size-6.5 place-items-center rounded-full bg-surface text-foreground">
-                ↓
-              </span>
-            </a>
-            <a
-              className="flex items-center gap-2 text-sm font-bold"
-              href="mailto:negar.nobakhti01@gmail.com"
-            >
-              <FaEnvelope /> Email me
-            </a>
+        <div className="w-full flex flex-col gap-4 tablet:flex-row tablet:justify-between">
+          <div className="relative z-2">
+            <h1 className="m-0 flex items-end text-lg font-medium tracking-tighter">
+              Hi, I'm{" "}
+              <strong className="block text-4xl font-extrabold text-accent pl-2 tablet:text-6xl">
+                Negar
+              </strong>
+            </h1>
+            <p className="mt-6 mb-3 text-base leading-normal font-bold">
+              Web developer · HCI specialist
+            </p>
+            <p className="m-0 max-w-140 text-base leading-relaxed text-muted">
+              I am passionate about creating usable, impactful, and maintainable
+              digital systems through thoughtful problem identification,
+              user-centered design, and close team collaboration.
+            </p>
+            <p className="my-6 flex items-center gap-2.5 text-sm uppercase tracking-widest text-muted">
+              <span className="size-2 rounded-full bg-status" /> Available for
+              opportunities
+            </p>
+            <div className="mt-7.5 flex items-center gap-6">
+              <a
+                className="inline-flex items-center justify-center gap-5 rounded-full bg-foreground py-4 pr-5 pl-6 text-sm font-bold text-surface transition-[translate,background-color] duration-200 hover:-translate-y-0.5 hover:bg-accent-dark"
+                href="#projects"
+              >
+                Explore my work{" "}
+                <span className="grid size-6.5 place-items-center rounded-full bg-surface text-foreground">
+                  ↓
+                </span>
+              </a>
+              <a
+                className="flex items-center gap-2 text-sm font-bold"
+                href="mailto:negar.nobakhti01@gmail.com"
+              >
+                <FaEnvelope /> Email me
+              </a>
+            </div>
+          </div>
+          <div className="profile-frame relative order-first mx-auto mb-2.5 flex justify-center before:absolute before:bottom-7.5 before:-left-6 before:z-3 before:size-25 before:rounded-full before:bg-accent before:opacity-25 before:mix-blend-multiply before:content-[''] tablet:order-none tablet:mx-0 tablet:mb-0 tablet:before:-left-6 tablet:before:size-32.5">
+            <Image
+              src="/Negar_Headshot_nobg.png"
+              alt="Portrait of Negar Nobakhti"
+              fill
+              className="z-2 portrait-shape object-cover object-portrait [filter:saturate(.88)] shadow-xl"
+              priority
+            />
+            <div className="portrait-ring absolute top-9.5 -right-7.5 z-1 rounded-full border border-accent-dark opacity-30 tablet:-right-7.5" />
           </div>
         </div>
-        <div className="profile-frame relative order-first mx-auto mb-2.5 flex justify-center before:absolute before:bottom-7.5 before:-left-6 before:z-3 before:size-25 before:rounded-full before:bg-accent before:opacity-25 before:mix-blend-multiply before:content-[''] tablet:order-none tablet:mx-0 tablet:mb-0 tablet:before:-left-6 tablet:before:size-32.5">
-          <Image
-            src="/Negar_Headshot_nobg.png"
-            alt="Portrait of Negar Nobakhti"
-            fill
-            className="z-2 portrait-shape object-cover object-portrait [filter:saturate(.88)] shadow-xl"
-            priority
-          />
-          <div className="portrait-ring absolute top-9.5 -right-7.5 z-1 rounded-full border border-accent-dark opacity-30 tablet:-right-7.5" />
-        </div>
-        <div className="absolute bottom-6 left-0 grid w-full grid-cols-2 gap-x-3.5 gap-y-2.5 text-xs text-muted tablet:bottom-9 tablet:flex tablet:w-auto tablet:gap-6 [&_span]:flex [&_span]:items-center [&_span]:gap-2 [&_a]:flex [&_a]:items-center [&_a]:gap-2 [&_a:hover]:text-accent [&_a:nth-child(2)]:col-span-full">
+        <div className="w-full mt-4 flex flex-col gap-x-3.5 gap-y-2.5 text-xs text-muted tablet:flex-row tablet:gap-6 [&_span]:flex [&_span]:items-center [&_span]:gap-2 [&_a]:flex [&_a]:items-center [&_a]:gap-2 [&_a:hover]:text-accent [&_a:nth-child(2)]:col-span-full">
           <span>
             <FaLocationDot /> Siegen, Germany
           </span>

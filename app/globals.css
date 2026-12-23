@@ -91,7 +91,7 @@
   height: 15.625rem;
 }
 
-@media (min-width: 43.75rem) {
+@media (min-width: var(--breakpoint-tablet)) {
   .hero-columns {
     grid-template-columns: minmax(0, 1fr) 18.75rem;
   }
@@ -119,7 +119,7 @@
   }
 }
 
-@media (min-width: 56.25rem) {
+@media (min-width: var(--breakpoint-desktop)) {
   .hero-columns {
     grid-template-columns: minmax(0, 1fr) 24.375rem;
   }
