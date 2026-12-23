@@ -18,14 +18,10 @@ export default function Home() {
         id="top"
       >
         <div className="relative z-2">
-          <p className="mb-6 flex items-center gap-2.5 text-sm uppercase tracking-widest text-muted">
-            <span className="size-2 rounded-full bg-status" /> Available for
-            opportunities
-          </p>
-          <h1 className="m-0 text-6xl leading-[0.9] font-medium tracking-tighter tablet:text-hero">
-            Negar{" "}
-            <strong className="block font-extrabold text-accent pl-4">
-              Nobakhti
+          <h1 className="m-0 flex items-end text-lg font-medium tracking-tighter">
+            Hi, I'm{" "}
+            <strong className="block text-4xl font-extrabold text-accent pl-2 tablet:text-6xl">
+              Negar
             </strong>
           </h1>
           <p className="mt-6 mb-3 text-base leading-normal font-bold">
@@ -35,6 +31,10 @@ export default function Home() {
             I am passionate about creating usable, impactful, and maintainable
             digital systems through thoughtful problem identification,
             user-centered design, and close team collaboration.
+          </p>
+          <p className="my-6 flex items-center gap-2.5 text-sm uppercase tracking-widest text-muted">
+            <span className="size-2 rounded-full bg-status" /> Available for
+            opportunities
           </p>
           <div className="mt-7.5 flex items-center gap-6">
             <a
