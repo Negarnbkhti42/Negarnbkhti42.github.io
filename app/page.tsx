@@ -14,14 +14,14 @@ export default function Home() {
   return (
     <>
       <header
-        className="relative flex flex-col min-h-0 items-center gap-0 pt-13 pb-27.5 tablet:min-h-155 tablet:gap-17 tablet:pt-14 tablet:pb-23 desktop:gap-7.5"
+        className="relative flex flex-col min-h-0 items-center gap-0 pt-13 pb-10 tablet:min-h-155 tablet:gap-17 tablet:pt-14 tablet:pb-23 desktop:gap-7.5"
         id="top"
       >
         <div className="w-full flex flex-col gap-4 tablet:flex-row tablet:justify-between">
           <div className="relative z-2">
-            <h1 className="m-0 flex items-end text-lg font-medium tracking-tighter">
+            <h1 className="m-0 text-6xl leading-[0.7] font-medium tracking-tighter tablet:text-hero">
               Hi, I'm{" "}
-              <strong className="block text-4xl font-extrabold text-accent pl-2 tablet:text-6xl">
+              <strong className="block font-extrabold text-accent pl-4">
                 Negar
               </strong>
             </h1>

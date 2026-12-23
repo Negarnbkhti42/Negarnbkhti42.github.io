@@ -1,8 +1,10 @@
 @import "tailwindcss";
 
 @theme inline {
+
   --breakpoint-tablet: 43.75rem;
   --breakpoint-desktop: 56.25rem;
+  --text-hero: clamp(3.625rem, 7vw, 5.75rem);
   --text-footer: clamp(2rem, 4vw, 3.25rem);
   --text-header: clamp(2.625rem, 5vw, 4rem);
   --text-section: clamp(2rem, 4vw, 2.5rem);
@@ -91,7 +93,7 @@
   height: 15.625rem;
 }
 
-@media (min-width: var(--breakpoint-tablet)) {
+@media (min-width: 43.75rem) {
   .hero-columns {
     grid-template-columns: minmax(0, 1fr) 18.75rem;
   }
@@ -119,7 +121,7 @@
   }
 }
 
-@media (min-width: var(--breakpoint-desktop)) {
+@media (min-width: 56.25rem) {
   .hero-columns {
     grid-template-columns: minmax(0, 1fr) 24.375rem;
   }
