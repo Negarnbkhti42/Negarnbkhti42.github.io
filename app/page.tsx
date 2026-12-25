@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Projects from "./components/Projects";
 import {
+  FaCode,
   FaEnvelope,
   FaLinkedin,
   FaGithub,
@@ -18,8 +19,8 @@ export default function Home() {
         id="top"
       >
         <div className="w-full flex flex-col gap-4 tablet:flex-row tablet:justify-between">
-          <div className="relative z-2">
-            <h1 className="m-0 text-6xl leading-[0.7] font-medium tracking-tighter tablet:text-hero">
+          <div className="relative z-2 tablet:min-w-0">
+            <h1 className="m-0 mb-8 text-6xl leading-[0.7] font-medium tracking-tighter tablet:text-hero">
               Hi, I'm{" "}
               <strong className="block font-extrabold text-accent pl-4">
                 Negar
@@ -55,7 +56,7 @@ export default function Home() {
               </a>
             </div>
           </div>
-          <div className="profile-frame relative order-first mx-auto mb-2.5 flex justify-center before:absolute before:bottom-7.5 before:-left-6 before:z-3 before:size-25 before:rounded-full before:bg-accent before:opacity-25 before:mix-blend-multiply before:content-[''] tablet:order-none tablet:mx-0 tablet:mb-0 tablet:before:-left-6 tablet:before:size-32.5">
+          <div className="profile-frame relative order-first mx-auto mb-2.5 flex h-[18.75rem] w-[14.375rem] shrink-0 justify-center before:absolute before:bottom-7.5 before:-left-6 before:z-3 before:size-25 before:rounded-full before:border-2 before:border-dashed before:border-accent before:content-[''] tablet:order-none tablet:mx-0 tablet:mb-0 tablet:w-[17.5rem] tablet:h-[23.75rem] tablet:before:-left-6 tablet:before:size-32.5 desktop:w-[20.625rem] desktop:h-[26.875rem]">
             <Image
               src="/Negar_Headshot_nobg.png"
               alt="Portrait of Negar Nobakhti"
@@ -63,7 +64,21 @@ export default function Home() {
               className="z-2 portrait-shape object-cover object-portrait [filter:saturate(.88)] shadow-xl"
               priority
             />
-            <div className="portrait-ring absolute top-9.5 -right-7.5 z-1 rounded-full border border-accent-dark opacity-30 tablet:-right-7.5" />
+            <span className="absolute right-2 top-4 z-4 inline-flex items-center gap-2 rounded-md border border-line bg-surface/95 px-3 py-2 font-mono text-xs text-accent-dark shadow-sm">
+              <FaCode aria-hidden="true" />
+              profile.tsx
+            </span>
+            <div className="portrait-ring absolute top-9.5 -right-7.5 z-1 rounded-full border border-dashed border-accent-dark opacity-50 tablet:-right-7.5">
+              <span className="absolute right-1 top-1/2 size-3 -translate-y-1/2 rounded-full border-2 border-background bg-accent" />
+            </div>
+            <div className="absolute bottom-3 right-0 z-4 rounded-xl border border-line bg-surface px-4 py-3 shadow-lg tablet:-right-3">
+              <p className="m-0 font-mono text-[0.625rem] uppercase tracking-widest text-muted">
+                Focus
+              </p>
+              <p className="mt-1 mb-0 text-sm font-bold text-foreground">
+                HCI <span className="text-accent">×</span> Frontend
+              </p>
+            </div>
           </div>
         </div>
         <div className="w-full mt-4 flex flex-col gap-x-3.5 gap-y-2.5 text-xs text-muted tablet:flex-row tablet:gap-6 [&_span]:flex [&_span]:items-center [&_span]:gap-2 [&_a]:flex [&_a]:items-center [&_a]:gap-2 [&_a:hover]:text-accent [&_a:nth-child(2)]:col-span-full">

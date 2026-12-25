@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { FaBars, FaXmark } from "react-icons/fa6";
 
 const links = [
-  { href: "/", label: "About" },
+  { href: "/about", label: "About" },
   { href: "/#skills", label: "Skills" },
   { href: "/resume", label: "Resum\u00e9" },
   { href: "/projects", label: "Projects" },
