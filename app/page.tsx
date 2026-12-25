@@ -19,7 +19,7 @@ export default function Home() {
       >
         <div className="w-full flex flex-col gap-4 tablet:flex-row tablet:justify-between">
           <div className="relative z-2">
-            <h1 className="m-0 text-6xl leading-[0.7] font-medium tracking-tighter tablet:text-hero">
+            <h1 className="m-0 mb-8 text-6xl leading-[0.7] font-medium tracking-tighter tablet:text-hero">
               Hi, I'm{" "}
               <strong className="block font-extrabold text-accent pl-4">
                 Negar
