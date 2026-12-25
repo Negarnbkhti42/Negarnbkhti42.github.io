@@ -29,9 +29,9 @@ export default function AboutPage() {
               A little more human than my GitHub
             </p>
             <h1 className="m-0 max-w-160 text-5xl leading-[1.04] font-extrabold tracking-[-0.06em] text-foreground tablet:text-6xl desktop:text-7xl">
-              Curious by nature.
+              Curious by nature
               <span className="mt-1 block font-serif font-normal italic text-accent">
-                A maker at heart.
+                A maker at heart
               </span>
             </h1>
             <p className="mt-6 mb-0 max-w-125 text-base leading-relaxed text-muted tablet:text-lg">
@@ -89,7 +89,7 @@ export default function AboutPage() {
               className="m-0 text-3xl font-extrabold tracking-tight text-foreground tablet:text-4xl"
               id="curious-heading"
             >
-              What I care about
+              What matters to me
             </h2>
           </div>
           <span className="hidden items-center gap-2 rounded-full border border-line bg-surface px-4 py-2 font-mono text-xs text-muted tablet:flex">
@@ -148,7 +148,7 @@ export default function AboutPage() {
         </div>
         <div className="relative z-1">
           <p className="mb-2 text-xs font-extrabold uppercase tracking-[0.2em] text-accent">
-            Currently collecting little joys
+            Life is the little joys
           </p>
           <h2
             className="m-0 max-w-140 text-3xl leading-tight font-extrabold tracking-tight tablet:text-4xl"
