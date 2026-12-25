@@ -1,25 +1,27 @@
 import Image from "next/image";
 import Link from "next/link";
 import {
-  FaAsterisk,
   FaBookOpen,
+  FaCode,
   FaDumbbell,
   FaGamepad,
   FaHands,
+  FaLaptopCode,
   FaPeopleGroup,
   FaPersonSwimming,
   FaPuzzlePiece,
+  FaTerminal,
   FaUtensils,
   FaUsersViewfinder,
-  FaWandMagicSparkles,
 } from "react-icons/fa6";
 import styles from "./about.module.css";
+import { PiYarnFill } from "react-icons/pi";
 
 const hobbies = [
   {
     name: "Crocheting",
-    note: "One stitch at a time",
-    icon: FaHands,
+    note: "Building one stitch at a time",
+    icon: PiYarnFill,
     iconColor: "text-accent",
     tilt: "md:rotate-[-2deg]",
   },
@@ -32,14 +34,14 @@ const hobbies = [
   },
   {
     name: "Cooking",
-    note: "A little bit of everything",
+    note: "A little bit of every flavor",
     icon: FaUtensils,
     iconColor: "text-status",
     tilt: "md:rotate-[2deg]",
   },
   {
     name: "Jigsaw puzzles",
-    note: "The joy is in the details",
+    note: "Patience makes the picture",
     icon: FaPuzzlePiece,
     iconColor: "text-foreground",
     tilt: "md:rotate-[-1.5deg]",
@@ -53,7 +55,7 @@ const hobbies = [
   },
   {
     name: "Gaming",
-    note: "A different kind of world-building",
+    note: "A different kind of world exploration",
     icon: FaGamepad,
     iconColor: "text-accent",
     tilt: "md:rotate-[-2deg]",
@@ -80,7 +82,7 @@ const interests = [
     title: "Curious maker energy",
     description:
       "From a scrappy prototype to a carefully refactored system, I’m happiest learning by making—and making things better as I go.",
-    icon: FaWandMagicSparkles,
+    icon: FaLaptopCode,
   },
   {
     number: "03",
@@ -94,18 +96,21 @@ const interests = [
 export default function AboutPage() {
   return (
     <div className="pb-20 pt-8 tablet:pb-28 tablet:pt-12">
-      <header className="relative overflow-hidden rounded-[2rem] bg-accent-soft px-6 py-9 tablet:px-10 tablet:py-12 desktop:px-14 desktop:py-16">
+      <header
+        className={`${styles.techGrid} relative overflow-hidden rounded-[2rem] bg-accent-soft px-6 py-9 tablet:px-10 tablet:py-12 desktop:px-14 desktop:py-16`}
+      >
+        <div
+          aria-hidden="true"
+          className={`${styles.codeSticker} ${styles.floaty} absolute right-[7%] top-[10%] hidden rounded-xl border border-line bg-surface/90 px-4 py-3 font-mono text-xs shadow-sm desktop:block`}
+        >
+          <span className="text-accent">const</span> focus ={" "}
+          <span className="text-status">&quot;usability&quot;</span>;
+        </div>
         <span
           aria-hidden="true"
-          className={`${styles.floaty} absolute right-[8%] top-[11%] hidden text-4xl text-accent desktop:block`}
+          className={`${styles.floatySlow} absolute bottom-[13%] left-[48%] hidden font-mono text-2xl font-bold text-accent-dark desktop:block`}
         >
-          <FaAsterisk />
-        </span>
-        <span
-          aria-hidden="true"
-          className={`${styles.floatySlow} absolute bottom-[15%] left-[45%] hidden text-3xl text-accent-dark desktop:block`}
-        >
-          <FaAsterisk />
+          {"</>"}
         </span>
         <div className="relative z-1 grid items-center gap-9 tablet:grid-cols-[1fr_0.8fr] tablet:gap-7 desktop:grid-cols-[1fr_0.72fr] desktop:gap-12">
           <div className="order-2 tablet:order-1">
@@ -133,8 +138,16 @@ export default function AboutPage() {
           </div>
 
           <div
-            className={`${styles.photoCard} relative order-1 mx-auto w-fit rotate-2 rounded-[1.5rem] bg-surface p-3 pb-12 shadow-xl tablet:order-2 tablet:rotate-3`}
+            className={`${styles.photoCard} relative order-1 mx-auto w-fit rounded-[1rem] border border-line bg-surface p-2 pb-11 shadow-xl tablet:order-2`}
           >
+            <div className="flex h-7 items-center gap-1.5 px-2">
+              <span className="size-2 rounded-full bg-accent" />
+              <span className="size-2 rounded-full bg-muted" />
+              <span className="size-2 rounded-full bg-status" />
+              <span className="ml-2 font-mono text-[0.625rem] text-muted">
+                negar.profile
+              </span>
+            </div>
             <div className="relative size-56 overflow-hidden rounded-[1rem] bg-accent-soft tablet:size-64 desktop:size-76">
               <Image
                 alt="Negar Nobakhti"
@@ -145,14 +158,11 @@ export default function AboutPage() {
                 src="/Negar_Headshot_nobg.png"
               />
             </div>
-            <p className="absolute inset-x-0 bottom-3 m-0 text-center font-serif text-xl italic text-foreground">
-              hi, I&apos;m Negar!
-            </p>
             <span
               aria-hidden="true"
-              className={`${styles.floatySlow} absolute -right-5 -top-5 grid size-12 place-items-center rounded-full bg-accent text-xl text-surface shadow-md`}
+              className={`${styles.floatySlow} absolute -right-5 -top-5 grid size-12 place-items-center rounded-full bg-accent text-lg text-surface shadow-md`}
             >
-              <FaWandMagicSparkles aria-hidden="true" />
+              <FaTerminal aria-hidden="true" />
             </span>
           </div>
         </div>
@@ -171,11 +181,9 @@ export default function AboutPage() {
               What I care about
             </h2>
           </div>
-          <span
-            aria-hidden="true"
-            className="hidden text-4xl text-accent tablet:block"
-          >
-            <FaAsterisk />
+          <span className="hidden items-center gap-2 rounded-full border border-line bg-surface px-4 py-2 font-mono text-xs text-muted tablet:flex">
+            <FaCode className="text-accent" aria-hidden="true" />
+            Humans / software
           </span>
         </div>
         <div className="grid gap-4 tablet:grid-cols-3 tablet:gap-5">
@@ -189,7 +197,8 @@ export default function AboutPage() {
               >
                 <div className="mb-8 flex items-center justify-between">
                   <span className="text-xs font-extrabold tracking-widest text-muted">
-                    {interest.number} / {interests.length}
+                    {interest.number} /{" "}
+                    {String(interests.length).padStart(2, "0")}
                   </span>
                   <span
                     aria-hidden="true"
@@ -215,12 +224,17 @@ export default function AboutPage() {
         className="relative overflow-hidden rounded-[2rem] bg-footer-background px-6 py-10 text-surface tablet:px-10 tablet:py-14"
         id="little-joys"
       >
-        <span
+        <div
           aria-hidden="true"
-          className={`${styles.floaty} absolute right-8 top-8 hidden text-5xl text-accent desktop:block`}
+          className={`${styles.floaty} absolute right-8 top-8 hidden rounded-xl border border-footer-muted/40 bg-surface/5 px-4 py-3 font-mono text-xs text-footer-muted desktop:block`}
         >
-          <FaAsterisk />
-        </span>
+          <div className="mb-2 flex gap-1.5">
+            <span className="size-2 rounded-full bg-accent" />
+            <span className="size-2 rounded-full bg-footer-muted" />
+            <span className="size-2 rounded-full bg-status" />
+          </div>
+          <span className="text-accent">$</span> grep joy ./everyday
+        </div>
         <div className="relative z-1">
           <p className="mb-2 text-xs font-extrabold uppercase tracking-[0.2em] text-accent">
             Currently collecting little joys
@@ -243,7 +257,7 @@ export default function AboutPage() {
 
               return (
                 <li
-                  className={`${styles.hobbyCard} ${hobby.tilt} min-h-36 rounded-[1.25rem] border border-line bg-surface p-4 text-foreground tablet:min-h-40 tablet:p-5`}
+                  className={`${styles.hobbyCard} ${hobby.tilt} min-h-36 rounded-xl border border-line bg-surface p-4 text-foreground tablet:min-h-40 tablet:p-5`}
                   key={hobby.name}
                   style={{ animationDelay: `${index * 70}ms` }}
                 >
