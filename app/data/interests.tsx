@@ -19,7 +19,7 @@ export const hobbies = [
     icon: PiYarnFill,
     iconColor: "text-accent",
     tilt: "rotate-[-2deg]",
-    hoverTilt: "rotate-[-20deg]",
+    hoverTilt: "hover:rotate-[-6deg]",
   },
   {
     name: "Swimming",
@@ -27,7 +27,7 @@ export const hobbies = [
     icon: FaPersonSwimming,
     iconColor: "text-accent-dark",
     tilt: "rotate-[1.5deg]",
-    hoverTilt: "rotate-[-4deg]",
+    hoverTilt: "hover:rotate-[3deg]",
   },
   {
     name: "Cooking",
@@ -35,7 +35,7 @@ export const hobbies = [
     icon: FaUtensils,
     iconColor: "text-status",
     tilt: "rotate-[2deg]",
-    hoverTilt: "rotate-[-4deg]",
+    hoverTilt: "hover:rotate-[6deg]",
   },
   {
     name: "Jigsaw puzzles",
@@ -43,7 +43,7 @@ export const hobbies = [
     icon: FaPuzzlePiece,
     iconColor: "text-foreground",
     tilt: "rotate-[-1.5deg]",
-    hoverTilt: "rotate-[-4deg]",
+    hoverTilt: "hover:rotate-[-3deg]",
   },
   {
     name: "Anime & Manga",
@@ -51,7 +51,7 @@ export const hobbies = [
     icon: SiMangaupdates,
     iconColor: "text-accent-dark",
     tilt: "rotate-[1deg]",
-    hoverTilt: "rotate-[-4deg]",
+    hoverTilt: "hover:rotate-[3deg]",
   },
   {
     name: "Reading",
@@ -59,7 +59,7 @@ export const hobbies = [
     icon: FaBookOpen,
     iconColor: "text-status",
     tilt: "rotate-[1.5deg]",
-    hoverTilt: "rotate-[-4deg]",
+    hoverTilt: "hover:rotate-[3deg]",
   },
   {
     name: "Gaming",
@@ -67,7 +67,7 @@ export const hobbies = [
     icon: FaGamepad,
     iconColor: "text-accent",
     tilt: "rotate-[-2deg]",
-    hoverTilt: "rotate-[-4deg]",
+    hoverTilt: "hover:rotate-[-6deg]",
   },
 ];
 
