@@ -9,6 +9,7 @@ import {
   FaUtensils,
   FaUsersViewfinder,
 } from "react-icons/fa6";
+import { SiMangaupdates } from "react-icons/si";
 import { PiYarnFill } from "react-icons/pi";
 
 export const hobbies = [
@@ -43,7 +44,7 @@ export const hobbies = [
   {
     name: "Anime & Manga",
     note: "Always open to a recommendation",
-    icon: FaBookOpen,
+    icon: SiMangaupdates,
     iconColor: "text-accent-dark",
     tilt: "md:rotate-[1deg]",
   },
@@ -55,9 +56,9 @@ export const hobbies = [
     tilt: "md:rotate-[-2deg]",
   },
   {
-    name: "Gym",
-    note: "Strong mind, strong body",
-    icon: FaDumbbell,
+    name: "Reading",
+    note: "Fiction or not",
+    icon: FaBookOpen,
     iconColor: "text-status",
     tilt: "md:rotate-[1.5deg]",
   },
