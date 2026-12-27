@@ -8,7 +8,6 @@ import {
   FaLocationDot,
 } from "react-icons/fa6";
 
-import educations from "./data/education.json";
 import { skills, engineeringSkills } from "./data/skills";
 
 export default function Home() {
