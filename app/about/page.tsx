@@ -163,7 +163,7 @@ export default function AboutPage() {
             curiosity.
           </p>
 
-          <ul className="m-0 grid list-none grid-cols-2 gap-3 p-0 tablet:grid-cols-3 tablet:gap-4 desktop:grid-cols-4">
+          <ul className="m-0 grid list-none grid-cols-2 gap-6 p-0 tablet:grid-cols-3 desktop:grid-cols-4">
             {hobbies.map((hobby) => (
               <li key={hobby.name}>
                 <HobbyCard hobby={hobby} />

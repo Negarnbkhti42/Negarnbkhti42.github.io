@@ -1,6 +1,5 @@
 import {
   FaBookOpen,
-  FaDumbbell,
   FaGamepad,
   FaLaptopCode,
   FaPeopleGroup,
@@ -9,7 +8,7 @@ import {
   FaUtensils,
   FaUsersViewfinder,
 } from "react-icons/fa6";
-import { SiMangaupdates } from "react-icons/si";
+import { HiOutlineChatBubbleLeft } from "react-icons/hi2";
 import { PiYarnFill } from "react-icons/pi";
 
 export const hobbies = [
@@ -48,14 +47,14 @@ export const hobbies = [
   {
     name: "Anime & Manga",
     note: "Always open to a recommendation",
-    icon: SiMangaupdates,
+    icon: HiOutlineChatBubbleLeft,
     iconColor: "text-accent-dark",
     tilt: "rotate-[1deg]",
     hoverTilt: "hover:rotate-[3deg]",
   },
   {
     name: "Reading",
-    note: "Fiction or not",
+    note: "More fiction than not",
     icon: FaBookOpen,
     iconColor: "text-status",
     tilt: "rotate-[1.5deg]",
