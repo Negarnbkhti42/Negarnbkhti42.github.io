@@ -49,18 +49,18 @@ export const hobbies = [
     tilt: "md:rotate-[1deg]",
   },
   {
-    name: "Gaming",
-    note: "A different kind of world exploration",
-    icon: FaGamepad,
-    iconColor: "text-accent",
-    tilt: "md:rotate-[-2deg]",
-  },
-  {
     name: "Reading",
     note: "Fiction or not",
     icon: FaBookOpen,
     iconColor: "text-status",
     tilt: "md:rotate-[1.5deg]",
+  },
+  {
+    name: "Gaming",
+    note: "A different kind of world exploration",
+    icon: FaGamepad,
+    iconColor: "text-accent",
+    tilt: "md:rotate-[-2deg]",
   },
 ];
 

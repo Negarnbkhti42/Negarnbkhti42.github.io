@@ -36,9 +36,9 @@ export default function AboutPage() {
             </h1>
             <p className="mt-6 mb-0 max-w-125 text-base leading-relaxed text-muted tablet:text-lg">
               I&apos;m Negar—a software engineer and HCI master&apos;s student{" "}
-              who cares about the people on the other side of the screen. When{" "}
-              I&apos;m away from one, I&apos;m usually making, moving, or
-              getting happily lost in a good story.
+              itching to tackle real problems through my screen. When I&apos;m
+              away from one, I&apos;m usually making, moving, or getting happily
+              lost in a good story.
             </p>
             <a
               className="mt-7 inline-flex items-center gap-3 rounded-full bg-accent px-5 py-3.5 text-sm font-bold text-surface transition-colors hover:bg-accent-dark"
