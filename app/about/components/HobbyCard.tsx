@@ -16,7 +16,11 @@ export default function HobbyCard({ hobby }: Readonly<HobbyCardProps>) {
   const HobbyIcon = hobby.icon;
   return (
     <div
-      className={`origin-center transition-transform duration-300 ${hobby.tilt} ${hobby.hoverTilt} min-h-36 rounded-xl border border-line bg-surface p-4 text-foreground tablet:min-h-40 tablet:p-5`}
+      className={`relative origin-center transition-transform duration-300 ${hobby.tilt} ${hobby.hoverTilt} min-h-36 border border-line bg-surface p-4 text-foreground tablet:min-h-40 tablet:p-5     before:content-[''] before:absolute before:-top-3 before:left-1/2
+    before:-translate-x-1/2 before:-rotate-2 before:w-28 before:h-7
+    before:bg-white/40 before:backdrop-blur-[1px]
+    before:border-x-2 before:border-dashed before:border-white/70
+    before:shadow-sm`}
       key={hobby.name}
       // style={{ animationDelay: `${index * 70}ms` }}
     >
