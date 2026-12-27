@@ -195,23 +195,6 @@ export default function AboutPage() {
           </ul>
         </div>
       </section>
-
-      <section className="flex flex-col items-start justify-between gap-5 px-1 pt-14 tablet:flex-row tablet:items-center tablet:pt-18">
-        <div>
-          <p className="mb-2 text-xs font-extrabold uppercase tracking-[0.2em] text-accent">
-            Your turn
-          </p>
-          <h2 className="m-0 text-2xl font-extrabold tracking-tight text-foreground tablet:text-3xl">
-            What are you making lately?
-          </h2>
-        </div>
-        <Link
-          className="inline-flex items-center gap-3 rounded-full border border-foreground px-5 py-3.5 text-sm font-bold text-foreground transition-colors hover:bg-foreground hover:text-surface"
-          href="mailto:negar.nobakhti01@gmail.com"
-        >
-          Tell me about it <span aria-hidden="true">↗</span>
-        </Link>
-      </section>
     </div>
   );
 }
