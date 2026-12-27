@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FaCode, FaTerminal } from "react-icons/fa6";
 import styles from "./about.module.css";
 import { interests, hobbies } from "../data/interests";
+import HobbyCard from "./components/HobbyCard";
 
 export default function AboutPage() {
   return (
@@ -163,30 +164,11 @@ export default function AboutPage() {
           </p>
 
           <ul className="m-0 grid list-none grid-cols-2 gap-3 p-0 tablet:grid-cols-3 tablet:gap-4 desktop:grid-cols-4">
-            {hobbies.map((hobby, index) => {
-              const HobbyIcon = hobby.icon;
-
-              return (
-                <li
-                  className={`${styles.hobbyCard} ${hobby.tilt} min-h-36 rounded-xl border border-line bg-surface p-4 text-foreground tablet:min-h-40 tablet:p-5`}
-                  key={hobby.name}
-                  style={{ animationDelay: `${index * 70}ms` }}
-                >
-                  <span
-                    aria-hidden="true"
-                    className={`text-2xl ${hobby.iconColor}`}
-                  >
-                    <HobbyIcon />
-                  </span>
-                  <h3 className="mt-3 mb-1 text-base font-extrabold tablet:text-lg">
-                    {hobby.name}
-                  </h3>
-                  <p className="m-0 text-xs leading-relaxed text-muted tablet:text-sm">
-                    {hobby.note}
-                  </p>
-                </li>
-              );
-            })}
+            {hobbies.map((hobby) => (
+              <li key={hobby.name}>
+                <HobbyCard hobby={hobby} />
+              </li>
+            ))}
             <li className="flex min-h-36 items-center justify-center rounded-[1.25rem] border border-dashed border-footer-muted p-4 text-center font-serif text-lg italic text-footer-muted tablet:min-h-40 tablet:p-5">
               Always up for
               <br />
