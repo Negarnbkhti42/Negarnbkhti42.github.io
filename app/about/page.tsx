@@ -30,16 +30,17 @@ export default function AboutPage() {
               A little more human than my GitHub
             </p>
             <h1 className="m-0 max-w-160 text-5xl leading-[1.04] font-extrabold tracking-[-0.06em] text-foreground tablet:text-6xl desktop:text-7xl">
-              Curious by nature
-              <span className="mt-1 block font-serif font-normal italic text-accent">
-                A maker at heart
+              A maker at heart
+              <span className="mt-1 block font-serif font-normal tracking-normal text-xl italic text-accent">
+                From handling friends' projects during school to tackling
+                real-world problems
               </span>
             </h1>
             <p className="mt-6 mb-0 max-w-125 text-base leading-relaxed text-muted tablet:text-lg">
-              I&apos;m Negar—a software engineer and HCI master&apos;s student{" "}
-              itching to tackle real problems through my screen. When I&apos;m
-              away from one, I&apos;m usually making, moving, or getting happily
-              lost in a good story.
+              I enjoy engaging with issues, finding possible solutions to them
+              and tackling them through my screen. When I&apos;m away from one,
+              I&apos;m usually making, moving, or getting happily lost in a good
+              story.
             </p>
             <a
               className="mt-7 inline-flex items-center gap-3 rounded-full bg-accent px-5 py-3.5 text-sm font-bold text-surface transition-colors hover:bg-accent-dark"

@@ -75,7 +75,7 @@ export const interests = [
     number: "01",
     title: "People before pixels",
     description:
-      "I’m studying Human–Computer Interaction at Universität Siegen. I love learning what people need, then turning those insights into thoughtful, usable experiences.",
+      "At some point I realized I'm as interested in understanding people and their needs as I am in building the digital solution, which led me to study HCI.",
     icon: FaUsersViewfinder,
   },
   {
