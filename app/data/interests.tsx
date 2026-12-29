@@ -1,6 +1,5 @@
 import {
   FaBookOpen,
-  FaDumbbell,
   FaGamepad,
   FaLaptopCode,
   FaPeopleGroup,
@@ -9,6 +8,7 @@ import {
   FaUtensils,
   FaUsersViewfinder,
 } from "react-icons/fa6";
+import { HiOutlineChatBubbleLeft } from "react-icons/hi2";
 import { PiYarnFill } from "react-icons/pi";
 
 export const hobbies = [
@@ -17,49 +17,56 @@ export const hobbies = [
     note: "Building one stitch at a time",
     icon: PiYarnFill,
     iconColor: "text-accent",
-    tilt: "md:rotate-[-2deg]",
+    tilt: "rotate-[-2deg]",
+    hoverTilt: "hover:rotate-[-6deg]",
   },
   {
     name: "Swimming",
     note: "Former regional team swimmer",
     icon: FaPersonSwimming,
     iconColor: "text-accent-dark",
-    tilt: "md:rotate-[1.5deg]",
+    tilt: "rotate-[1.5deg]",
+    hoverTilt: "hover:rotate-[3deg]",
   },
   {
     name: "Cooking",
     note: "A little bit of every flavor",
     icon: FaUtensils,
     iconColor: "text-status",
-    tilt: "md:rotate-[2deg]",
+    tilt: "rotate-[2deg]",
+    hoverTilt: "hover:rotate-[6deg]",
   },
   {
     name: "Jigsaw puzzles",
-    note: "Patience makes the picture",
+    note: "Small pieces make the whole picture",
     icon: FaPuzzlePiece,
     iconColor: "text-foreground",
-    tilt: "md:rotate-[-1.5deg]",
+    tilt: "rotate-[-1.5deg]",
+    hoverTilt: "hover:rotate-[-3deg]",
   },
   {
     name: "Anime & Manga",
     note: "Always open to a recommendation",
-    icon: FaBookOpen,
+    icon: HiOutlineChatBubbleLeft,
     iconColor: "text-accent-dark",
-    tilt: "md:rotate-[1deg]",
+    tilt: "rotate-[1deg]",
+    hoverTilt: "hover:rotate-[3deg]",
+  },
+  {
+    name: "Reading",
+    note: "More fiction than not",
+    icon: FaBookOpen,
+    iconColor: "text-status",
+    tilt: "rotate-[1.5deg]",
+    hoverTilt: "hover:rotate-[3deg]",
   },
   {
     name: "Gaming",
     note: "A different kind of world exploration",
     icon: FaGamepad,
     iconColor: "text-accent",
-    tilt: "md:rotate-[-2deg]",
-  },
-  {
-    name: "Gym",
-    note: "Strong mind, strong body",
-    icon: FaDumbbell,
-    iconColor: "text-status",
-    tilt: "md:rotate-[1.5deg]",
+    tilt: "rotate-[-2deg]",
+    hoverTilt: "hover:rotate-[-6deg]",
   },
 ];
 
@@ -68,7 +75,7 @@ export const interests = [
     number: "01",
     title: "People before pixels",
     description:
-      "I’m studying Human–Computer Interaction at Universität Siegen. I love learning what people need, then turning those insights into thoughtful, usable experiences.",
+      "At some point I realized I'm as interested in understanding people and their needs as I am in building the digital solution, which led me to study HCI.",
     icon: FaUsersViewfinder,
   },
   {

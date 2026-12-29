@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FaCode, FaTerminal } from "react-icons/fa6";
 import styles from "./about.module.css";
 import { interests, hobbies } from "../data/interests";
+import HobbyCard from "./components/HobbyCard";
 
 export default function AboutPage() {
   return (
@@ -10,13 +11,6 @@ export default function AboutPage() {
       <header
         className={`${styles.techGrid} relative overflow-hidden rounded-[2rem] bg-accent-soft px-6 py-9 tablet:px-10 tablet:py-12 desktop:px-14 desktop:py-16`}
       >
-        <div
-          aria-hidden="true"
-          className={`${styles.codeSticker} ${styles.floaty} absolute right-[7%] top-[10%] hidden rounded-xl border border-line bg-surface/90 px-4 py-3 font-mono text-xs shadow-sm desktop:block`}
-        >
-          <span className="text-accent">const</span> focus ={" "}
-          <span className="text-status">&quot;usability&quot;</span>;
-        </div>
         <span
           aria-hidden="true"
           className={`${styles.floatySlow} absolute bottom-[13%] left-[48%] hidden font-mono text-2xl font-bold text-accent-dark desktop:block`}
@@ -29,16 +23,17 @@ export default function AboutPage() {
               A little more human than my GitHub
             </p>
             <h1 className="m-0 max-w-160 text-5xl leading-[1.04] font-extrabold tracking-[-0.06em] text-foreground tablet:text-6xl desktop:text-7xl">
-              Curious by nature
-              <span className="mt-1 block font-serif font-normal italic text-accent">
-                A maker at heart
+              A maker at heart
+              <span className="mt-1 block font-serif font-normal tracking-normal text-xl italic text-accent">
+                From (secretly) handling friends' projects during school to
+                tackling real-world problems
               </span>
             </h1>
             <p className="mt-6 mb-0 max-w-125 text-base leading-relaxed text-muted tablet:text-lg">
-              I&apos;m Negar—a software engineer and HCI master&apos;s student{" "}
-              who cares about the people on the other side of the screen. When{" "}
-              I&apos;m away from one, I&apos;m usually making, moving, or
-              getting happily lost in a good story.
+              I enjoy engaging with issues, finding possible solutions to them
+              and tackling them through my screen. When I&apos;m away from one,
+              I&apos;m usually making, moving, or getting happily lost in a good
+              story.
             </p>
             <a
               className="mt-7 inline-flex items-center gap-3 rounded-full bg-accent px-5 py-3.5 text-sm font-bold text-surface transition-colors hover:bg-accent-dark"
@@ -47,34 +42,42 @@ export default function AboutPage() {
               Meet the off-duty me <span aria-hidden="true">↓</span>
             </a>
           </div>
-
-          <div
-            className={`${styles.photoCard} relative order-1 mx-auto w-fit rounded-[1rem] border border-line bg-surface p-2 pb-11 shadow-xl tablet:order-2`}
-          >
-            <div className="flex h-7 items-center gap-1.5 px-2">
-              <span className="size-2 rounded-full bg-accent" />
-              <span className="size-2 rounded-full bg-muted" />
-              <span className="size-2 rounded-full bg-status" />
-              <span className="ml-2 font-mono text-[0.625rem] text-muted">
-                negar.profile
+          <div className="flex flex-col gap-6 order-1 tablet:order-2">
+            <div
+              aria-hidden="true"
+              className={`${styles.floaty} hidden w-fit -rotate-2 self-end rounded-xl border border-line bg-surface/90 px-4 py-3 font-mono text-xs shadow-sm desktop:block`}
+            >
+              <span className="text-accent">const</span> focus ={" "}
+              <span className="text-status">&quot;usability&quot;</span>;
+            </div>
+            <div
+              className={`${styles.photoCard} relative mx-auto w-fit rounded-[1rem] border border-line bg-surface p-2 pb-11 shadow-xl `}
+            >
+              <div className="flex h-7 items-center gap-1.5 px-2">
+                <span className="size-2 rounded-full bg-accent" />
+                <span className="size-2 rounded-full bg-muted" />
+                <span className="size-2 rounded-full bg-status" />
+                <span className="ml-2 font-mono text-[0.625rem] text-muted">
+                  negar.profile
+                </span>
+              </div>
+              <div className="relative size-56 overflow-hidden rounded-[1rem] bg-accent-soft tablet:size-64 desktop:size-76">
+                <Image
+                  alt="Negar Nobakhti"
+                  className="object-cover object-[center_65%]"
+                  fill
+                  priority
+                  sizes="(min-width: 900px) 304px, (min-width: 700px) 256px, 224px"
+                  src="/Negar_about.jpeg"
+                />
+              </div>
+              <span
+                aria-hidden="true"
+                className={`${styles.floatySlow} absolute -right-5 -top-5 grid size-12 place-items-center rounded-full bg-accent text-lg text-surface shadow-md`}
+              >
+                <FaTerminal aria-hidden="true" />
               </span>
             </div>
-            <div className="relative size-56 overflow-hidden rounded-[1rem] bg-accent-soft tablet:size-64 desktop:size-76">
-              <Image
-                alt="Negar Nobakhti"
-                className="object-cover object-[center_18%]"
-                fill
-                priority
-                sizes="(min-width: 900px) 304px, (min-width: 700px) 256px, 224px"
-                src="/Negar_Headshot_nobg.png"
-              />
-            </div>
-            <span
-              aria-hidden="true"
-              className={`${styles.floatySlow} absolute -right-5 -top-5 grid size-12 place-items-center rounded-full bg-accent text-lg text-surface shadow-md`}
-            >
-              <FaTerminal aria-hidden="true" />
-            </span>
           </div>
         </div>
       </header>
@@ -162,31 +165,12 @@ export default function AboutPage() {
             curiosity.
           </p>
 
-          <ul className="m-0 grid list-none grid-cols-2 gap-3 p-0 tablet:grid-cols-3 tablet:gap-4 desktop:grid-cols-4">
-            {hobbies.map((hobby, index) => {
-              const HobbyIcon = hobby.icon;
-
-              return (
-                <li
-                  className={`${styles.hobbyCard} ${hobby.tilt} min-h-36 rounded-xl border border-line bg-surface p-4 text-foreground tablet:min-h-40 tablet:p-5`}
-                  key={hobby.name}
-                  style={{ animationDelay: `${index * 70}ms` }}
-                >
-                  <span
-                    aria-hidden="true"
-                    className={`text-2xl ${hobby.iconColor}`}
-                  >
-                    <HobbyIcon />
-                  </span>
-                  <h3 className="mt-3 mb-1 text-base font-extrabold tablet:text-lg">
-                    {hobby.name}
-                  </h3>
-                  <p className="m-0 text-xs leading-relaxed text-muted tablet:text-sm">
-                    {hobby.note}
-                  </p>
-                </li>
-              );
-            })}
+          <ul className="m-0 grid list-none grid-cols-2 gap-6 p-0 tablet:grid-cols-3 desktop:grid-cols-4">
+            {hobbies.map((hobby) => (
+              <li key={hobby.name}>
+                <HobbyCard hobby={hobby} />
+              </li>
+            ))}
             <li className="flex min-h-36 items-center justify-center rounded-[1.25rem] border border-dashed border-footer-muted p-4 text-center font-serif text-lg italic text-footer-muted tablet:min-h-40 tablet:p-5">
               Always up for
               <br />
@@ -194,23 +178,6 @@ export default function AboutPage() {
             </li>
           </ul>
         </div>
-      </section>
-
-      <section className="flex flex-col items-start justify-between gap-5 px-1 pt-14 tablet:flex-row tablet:items-center tablet:pt-18">
-        <div>
-          <p className="mb-2 text-xs font-extrabold uppercase tracking-[0.2em] text-accent">
-            Your turn
-          </p>
-          <h2 className="m-0 text-2xl font-extrabold tracking-tight text-foreground tablet:text-3xl">
-            What are you making lately?
-          </h2>
-        </div>
-        <Link
-          className="inline-flex items-center gap-3 rounded-full border border-foreground px-5 py-3.5 text-sm font-bold text-foreground transition-colors hover:bg-foreground hover:text-surface"
-          href="mailto:negar.nobakhti01@gmail.com"
-        >
-          Tell me about it <span aria-hidden="true">↗</span>
-        </Link>
       </section>
     </div>
   );
