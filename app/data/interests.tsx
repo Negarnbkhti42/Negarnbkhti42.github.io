@@ -38,7 +38,7 @@ export const hobbies = [
   },
   {
     name: "Jigsaw puzzles",
-    note: "Patience makes the picture",
+    note: "Small pieces make the whole picture",
     icon: FaPuzzlePiece,
     iconColor: "text-foreground",
     tilt: "rotate-[-1.5deg]",
