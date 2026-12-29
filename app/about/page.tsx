@@ -11,13 +11,6 @@ export default function AboutPage() {
       <header
         className={`${styles.techGrid} relative overflow-hidden rounded-[2rem] bg-accent-soft px-6 py-9 tablet:px-10 tablet:py-12 desktop:px-14 desktop:py-16`}
       >
-        <div
-          aria-hidden="true"
-          className={`${styles.codeSticker} ${styles.floaty} absolute right-[7%] top-[10%] hidden rounded-xl border border-line bg-surface/90 px-4 py-3 font-mono text-xs shadow-sm desktop:block`}
-        >
-          <span className="text-accent">const</span> focus ={" "}
-          <span className="text-status">&quot;usability&quot;</span>;
-        </div>
         <span
           aria-hidden="true"
           className={`${styles.floatySlow} absolute bottom-[13%] left-[48%] hidden font-mono text-2xl font-bold text-accent-dark desktop:block`}
@@ -32,8 +25,8 @@ export default function AboutPage() {
             <h1 className="m-0 max-w-160 text-5xl leading-[1.04] font-extrabold tracking-[-0.06em] text-foreground tablet:text-6xl desktop:text-7xl">
               A maker at heart
               <span className="mt-1 block font-serif font-normal tracking-normal text-xl italic text-accent">
-                From handling friends' projects during school to tackling
-                real-world problems
+                From (secretly) handling friends' projects during school to
+                tackling real-world problems
               </span>
             </h1>
             <p className="mt-6 mb-0 max-w-125 text-base leading-relaxed text-muted tablet:text-lg">
@@ -49,34 +42,42 @@ export default function AboutPage() {
               Meet the off-duty me <span aria-hidden="true">↓</span>
             </a>
           </div>
-
-          <div
-            className={`${styles.photoCard} relative order-1 mx-auto w-fit rounded-[1rem] border border-line bg-surface p-2 pb-11 shadow-xl tablet:order-2`}
-          >
-            <div className="flex h-7 items-center gap-1.5 px-2">
-              <span className="size-2 rounded-full bg-accent" />
-              <span className="size-2 rounded-full bg-muted" />
-              <span className="size-2 rounded-full bg-status" />
-              <span className="ml-2 font-mono text-[0.625rem] text-muted">
-                negar.profile
+          <div className="flex flex-col gap-6 order-1 tablet:order-2">
+            <div
+              aria-hidden="true"
+              className={`${styles.floaty} hidden w-fit -rotate-2 self-end rounded-xl border border-line bg-surface/90 px-4 py-3 font-mono text-xs shadow-sm desktop:block`}
+            >
+              <span className="text-accent">const</span> focus ={" "}
+              <span className="text-status">&quot;usability&quot;</span>;
+            </div>
+            <div
+              className={`${styles.photoCard} relative mx-auto w-fit rounded-[1rem] border border-line bg-surface p-2 pb-11 shadow-xl `}
+            >
+              <div className="flex h-7 items-center gap-1.5 px-2">
+                <span className="size-2 rounded-full bg-accent" />
+                <span className="size-2 rounded-full bg-muted" />
+                <span className="size-2 rounded-full bg-status" />
+                <span className="ml-2 font-mono text-[0.625rem] text-muted">
+                  negar.profile
+                </span>
+              </div>
+              <div className="relative size-56 overflow-hidden rounded-[1rem] bg-accent-soft tablet:size-64 desktop:size-76">
+                <Image
+                  alt="Negar Nobakhti"
+                  className="object-cover object-[center_65%]"
+                  fill
+                  priority
+                  sizes="(min-width: 900px) 304px, (min-width: 700px) 256px, 224px"
+                  src="/Negar_about.jpeg"
+                />
+              </div>
+              <span
+                aria-hidden="true"
+                className={`${styles.floatySlow} absolute -right-5 -top-5 grid size-12 place-items-center rounded-full bg-accent text-lg text-surface shadow-md`}
+              >
+                <FaTerminal aria-hidden="true" />
               </span>
             </div>
-            <div className="relative size-56 overflow-hidden rounded-[1rem] bg-accent-soft tablet:size-64 desktop:size-76">
-              <Image
-                alt="Negar Nobakhti"
-                className="object-cover object-[center_65%]"
-                fill
-                priority
-                sizes="(min-width: 900px) 304px, (min-width: 700px) 256px, 224px"
-                src="/Negar_about.jpeg"
-              />
-            </div>
-            <span
-              aria-hidden="true"
-              className={`${styles.floatySlow} absolute -right-5 -top-5 grid size-12 place-items-center rounded-full bg-accent text-lg text-surface shadow-md`}
-            >
-              <FaTerminal aria-hidden="true" />
-            </span>
           </div>
         </div>
       </header>
