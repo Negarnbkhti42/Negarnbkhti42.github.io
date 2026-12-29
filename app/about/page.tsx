@@ -64,11 +64,11 @@ export default function AboutPage() {
             <div className="relative size-56 overflow-hidden rounded-[1rem] bg-accent-soft tablet:size-64 desktop:size-76">
               <Image
                 alt="Negar Nobakhti"
-                className="object-cover object-[center_18%]"
+                className="object-cover object-[center_65%]"
                 fill
                 priority
                 sizes="(min-width: 900px) 304px, (min-width: 700px) 256px, 224px"
-                src="/Negar_Headshot_nobg.png"
+                src="/Negar_about.jpeg"
               />
             </div>
             <span
